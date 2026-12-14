@@ -1,3 +1,9 @@
-node_modules/
-.verify/
+*.pyc
 .DS_Store
+.env
+.env.*
+.venv/
+.verify/
+__pycache__/
+dist/*.tmp
+node_modules/
