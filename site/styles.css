@@ -637,7 +637,152 @@ main {
   overflow-wrap: anywhere;
 }
 
-@media (max-width: 780px) {
+
+.review-form {
+  color: var(--ink);
+}
+
+.review-title {
+  margin: 0 0 0.1rem;
+  font-size: 1.5rem;
+}
+
+.review-subtitle {
+  margin: 0 0 0.06in;
+  color: var(--muted);
+  font-size: 9pt;
+}
+
+.review-instruction {
+  margin: 0 0 0.14in;
+  color: var(--muted);
+  font-size: 9pt;
+  max-width: 6.4in;
+}
+
+.review-fields {
+  display: grid;
+  gap: 0.1in;
+  margin: 0.14in 0 0.2in;
+}
+
+.review-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.1in;
+}
+
+.review-label {
+  flex: 0 0 1.75in;
+  font-size: 8.5pt;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6b5e4d;
+}
+
+.review-line {
+  flex: 1;
+  min-height: 0.28in;
+  border-bottom: 1px solid #766a59;
+  padding: 0 0.05in;
+}
+
+.review-form h3 {
+  margin: 0.2in 0 0.08in;
+  font-size: 11pt;
+}
+
+.review-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 9pt;
+}
+
+.review-table th,
+.review-table td {
+  border: 1px solid #9a8f7f;
+  padding: 0.06in;
+  text-align: left;
+  vertical-align: top;
+}
+
+.review-table th {
+  background: #f1e9da;
+  font-family: var(--sans);
+  font-size: 7.5pt;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.review-table td {
+  height: 0.34in;
+}
+
+.review-table td:first-child {
+  width: 0.28in;
+  text-align: center;
+}
+
+.review-checklist {
+  columns: 2;
+  column-gap: 0.3in;
+  padding-left: 0;
+}
+
+.review-checklist li {
+  font-size: 9.5pt;
+  margin-bottom: 0.28rem;
+  break-inside: avoid;
+}
+
+.review-decision {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25in;
+  font-size: 10pt;
+  margin: 0.1in 0 0.15in;
+}
+
+.checkmark {
+  display: inline-block;
+  width: 0.16in;
+  height: 0.16in;
+  border: 1.5px solid var(--forest);
+  border-radius: 2px;
+  margin-right: 0.06in;
+  vertical-align: -0.02in;
+}
+
+.review-notes {
+  border: 1px solid #9a8f7f;
+  min-height: 0.9in;
+  padding: 0.08in;
+}
+
+.review-sign {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25in;
+  margin-top: 0.2in;
+}
+
+.review-sign > div {
+  flex: 1 1 1.8in;
+}
+
+.review-line-block {
+  border-bottom: 1px solid #766a59;
+  height: 0.32in;
+}
+
+.review-sign p {
+  margin: 0.04in 0 0;
+  font-size: 8pt;
+  color: #6b5e4d;
+}
+
+@media screen and (max-width: 780px) {
   .hero {
     grid-template-columns: 1fr;
   }
@@ -687,9 +832,28 @@ main {
     max-width: none;
   }
 
-  .handbook table {
+  .handbook table,
+  .review-table {
     display: block;
     overflow-x: auto;
+  }
+
+  .review-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.02in;
+  }
+
+  .review-label {
+    flex: none;
+  }
+
+  .review-line {
+    width: 100%;
+  }
+
+  .review-checklist {
+    columns: 1;
   }
 }
 
@@ -810,8 +974,83 @@ main {
 
   .handbook table,
   .handbook pre,
-  .handbook blockquote {
+  .handbook blockquote,
+  .review-table {
     break-inside: avoid;
+  }
+
+  .review-form h3 {
+    break-after: avoid;
+  }
+
+  .review-form {
+    font-size: 9.5pt;
+  }
+
+  .review-title {
+    font-size: 1.35rem;
+    margin-bottom: 0.02in;
+  }
+
+  .review-subtitle {
+    margin-bottom: 0.08in;
+  }
+
+  .review-fields {
+    gap: 0.04in;
+    margin: 0.08in 0 0.1in;
+  }
+
+  .review-line {
+    min-height: 0.22in;
+  }
+
+  .review-form h3 {
+    margin: 0.1in 0 0.05in;
+    font-size: 10.5pt;
+  }
+
+  .review-table {
+    font-size: 8.5pt;
+  }
+
+  .review-table th,
+  .review-table td {
+    padding: 0.04in;
+  }
+
+  .review-table td {
+    height: 0.26in;
+  }
+
+  .review-checklist {
+    columns: 2;
+  }
+
+  .review-checklist li {
+    font-size: 9pt;
+    margin-bottom: 0.18rem;
+  }
+
+  .review-decision {
+    margin: 0.06in 0 0.08in;
+  }
+
+  .review-notes {
+    min-height: 0.8in;
+  }
+
+  .review-sign {
+    margin-top: 0.12in;
+    gap: 0.2in;
+  }
+
+  .review-line-block {
+    height: 0.22in;
+  }
+
+  .review-sign p {
+    margin-top: 0.02in;
   }
 
   a {

@@ -2,7 +2,7 @@
 
 Grant applications reward clear thinking, not fancy language. A program officer reads dozens of proposals. The ones that stand out answer the questions directly, use the funder's own words, and make the project easy to picture. AI can help you get a clean first draft. It cannot decide what your project is or promise outcomes you cannot deliver.
 
-This guide walks through the parts of a small grant application and gives you copyable prompts and a checklist.
+This guide walks through the parts of a small grant application and gives you copyable prompts and a checklist. It also includes a complete short blurb you can adapt for a letter of inquiry, a sponsor packet, or a one-paragraph ask.
 
 ## Read the guidelines before you write anything
 
@@ -119,6 +119,33 @@ Answer the question funders actually ask: what happens when the grant ends? You 
 
 Be honest about what depends on future funding. "We will seek a second year of support for scanning" is more credible than "the project will be self-sustaining" with no explanation.
 
+## A sample grant blurb
+
+A grant blurb is the short paragraph you paste into a letter of inquiry, a sponsor email, or a small application. It should name the need, the work, the outcome, and the amount. Here is a teaching example of about 140 words. Replace every fact and number with your own verified information.
+
+> **Project summary.** The Millville Historical Society requests $4,800 to rehouse and digitize 2,000 local photographs now stored in acidic envelopes in an unconditioned room. Volunteers will clean, catalog, scan, and store the images in archival sleeves, then publish a finding aid. The project protects fragile records and lets staff answer research requests from digital copies instead of handling originals. In the first year, we expect to answer 75 percent of requests from digital files and train eight volunteers in safe handling. The society will continue the work through its annual preservation budget and a second volunteer training session. Total project cost is $6,200, including $1,400 in in-kind volunteer time and supplies.
+
+A 50-word version for an email:
+
+> The Millville Historical Society seeks $4,800 to digitize 2,000 fragile local photographs, train eight volunteers, and answer most research requests from safe digital copies. The project protects a core collection and builds a process the society can continue after the grant.
+
+Before you send a blurb, check four things:
+
+1. **The funder's word limit.** A 140-word blurb is too long for a 50-word field.
+2. **Every number against a source.** The collection count, the request amount, the match, and the outcome targets.
+3. **The budget.** The amount in the blurb must match the budget exactly.
+4. **The funder's language.** Use their priorities where they honestly fit, not as decoration.
+
+If you cannot verify a number, cut it or replace it with a qualitative statement. A smaller true claim is stronger than a big invented one.
+
+Prompt:
+
+```text
+Write a 110-word grant blurb for [funder].
+Verified facts: [need, project, outcomes, amount, match, and duration]
+Rules: Use only these facts. Name the need, the work, the outcome, and the amount. Plain English, active voice, no buzzwords. Then write a 45-word email version. Do not invent numbers.
+```
+
 ## A grant checklist you can copy
 
 - [ ] I have read the full guidelines and scoring rubric.
@@ -126,6 +153,8 @@ Be honest about what depends on future funding. "We will seek a second year of s
 - [ ] The project fits the funder's stated priorities.
 - [ ] Our organization is eligible, and the deadline is on the calendar.
 - [ ] The need statement uses sourced numbers.
+- [ ] The short blurb names the need, the work, the outcome, and the amount.
+- [ ] Every number in the blurb matches the budget and a source.
 - [ ] The project description names who, what, when, and where.
 - [ ] Every outcome has an indicator, target, method, and timeline.
 - [ ] The budget math is checked in a spreadsheet.

@@ -69,6 +69,27 @@ Ask me for anything missing. Then give me one draft.
 
 The line about not adding facts is not a guarantee. Models sometimes ignore it. That is why step 2 exists. Still, it reduces invented details.
 
+## Choosing a tool without overthinking it
+
+You do not need a museum-specific product. A general assistant is enough for the tasks in this handbook. When you choose one, ask:
+
+- Can you use it without connecting a personal social account?
+- What does the provider say about training on what you type?
+- Can you delete a conversation?
+- Does it work on a local computer, or only in the cloud?
+- Who else can see the text, and is that acceptable for the draft?
+- What does it cost after the free tier ends?
+
+There are three broad options:
+
+1. **A free browser assistant.** Easiest to start. Use it for public text and notes you have already anonymized. Assume anything you type may be stored, and never paste private donor or visitor data.
+2. **A paid consumer plan.** Often adds data controls and longer context. It is still not a confidential records system.
+3. **A local model on your own computer.** More private, but it takes setup and a capable machine. It can be a good fit for sensitive drafting if your organization supports it. It is not required for this handbook.
+
+Try a harmless test before you trust a tool with real work: "Rewrite this sentence in plain English: The museum utilizes interpretive signage." Then check whether it followed your length rule and whether you can verify every claim. Judge the tool by whether it follows instructions, not by how confident it sounds.
+
+Whatever you choose, keep a person in the loop. A tool that writes beautifully but invents facts is worse than a blank page, because the errors take longer to catch.
+
 ## Privacy and permissions
 
 Do not paste the following into a public chatbot:
@@ -139,6 +160,7 @@ AI is a drafting tool, not an authority. The moment a task needs judgment, a per
 ## A short checklist before you move on
 
 - [ ] I know the four-step loop: Draft, Check, Edit, Approve.
+- [ ] I have chosen a tool and I know its privacy limits.
 - [ ] I will not paste private donor or visitor data into an AI tool.
 - [ ] I will verify every name, date, number, and object claim.
 - [ ] I will have a second person approve public text.

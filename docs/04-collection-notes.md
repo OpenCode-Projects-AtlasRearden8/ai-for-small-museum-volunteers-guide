@@ -153,4 +153,13 @@ Before pasting, replace names with roles and remove contact details. If the reco
 - [ ] A second person has compared the note to the deed of gift and accession file.
 - [ ] The record is stored in your permanent system, not only in a chat window.
 
+## Where to check official guidance
+
+- National Archives preservation guidance: https://www.archives.gov/preservation
+- American Association for State and Local History: https://aaslh.org/
+- National Council on Public History: https://ncph.org/
+- Library of Congress collections care: https://www.loc.gov/preservation/
+
+Your own collections policy and deed of gift come first. This guide is not legal advice and does not replace a conservator, registrar, or attorney.
+
 Next: [Grant Checklists](05-grant-checklists.md).

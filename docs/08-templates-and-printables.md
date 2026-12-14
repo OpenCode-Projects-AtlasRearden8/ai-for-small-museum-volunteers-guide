@@ -1,12 +1,13 @@
 # Templates and Printables
 
-The handbook includes a small static website with printable label and tour-card templates. Everything runs in your browser with no account, no install, and no internet connection after you download the files. You can type directly on the page, print, and reuse the templates all season.
+The handbook includes a small static website with printable label templates, tour cards, and a curator review worksheet. Everything runs in your browser with no account, no install, and no internet connection after you download the files. You can type directly on the page, print, and reuse the templates all season.
 
 ## What is in the site
 
 - [Home page](../site/index.html) — an overview and links to every guide.
 - [Printable exhibit labels](../site/labels.html) — three label sizes with example text you can edit.
 - [Printable tour cards](../site/tour-cards.html) — six five-part stop cards with cut lines.
+- [Curator review sheet](../site/review-sheet.html) — a one-page worksheet for checking claims, sources, privacy, and sign-off.
 - [Stylesheet](../site/styles.css) — shared screen and print styles.
 
 Open any page by double-clicking the file, or serve the folder locally (see the [README](../README.md)) and visit the address in your browser.
@@ -39,6 +40,10 @@ The tour-card page prints six cards per sheet on letter paper, with light cut li
 
 Each card has five parts: stop name, one fact, one story, one open question, and one look-for detail. That structure comes from [Tour Outlines and Tour Cards](03-tour-outlines.md). Fill in the facts from your own records, then have a second person read the cards aloud before the tour.
 
+## Printing the review sheet
+
+The [curator review sheet](../site/review-sheet.html) prints on one letter page. Use it for the second-person check before a label, tour, grant blurb, or newsletter goes public. Type into the fields or print a blank copy and fill it in by hand. Keep the completed sheet with the project file. The review method and a list of common red flags are in [Accuracy-Review Drills](07-accuracy-review-drills.md).
+
 ## Print settings that work
 
 - **Paper:** letter or A4, depending on your printer.
@@ -46,7 +51,7 @@ Each card has five parts: stop name, one fact, one story, one open question, and
 - **Margins:** default is fine for cards; use the smallest margin your printer allows for full-bleed labels if you plan to trim.
 - **Color:** the templates work in black and white. If you print in color, check contrast.
 - **Background graphics:** turn this on if you want the light guide boxes to print. Turn it off to save ink; the text still prints.
-- **Duplex:** off. These are single-sided cards and labels.
+- **Duplex:** off. These are single-sided cards, labels, and worksheets.
 
 ## Making the templates your own
 
@@ -60,6 +65,6 @@ These templates are designed for everyday exhibit and tour use, not for permanen
 
 ## Reusing templates across exhibits
 
-Keep a folder for each exhibit. Save the finished PDF, the source text, and a note about who approved it. When the next exhibit comes along, you can copy the structure and swap the content. That is how a small museum builds a repeatable process without buying new software.
+Keep a folder for each exhibit. Save the finished PDF, the source text, and the signed review sheet. The note about who approved it matters as much as the final file. When the next exhibit comes along, you can copy the structure and swap the content. That is how a small museum builds a repeatable process without buying new software.
 
 Next: go back to the [handbook index](index.md) or open the [printable labels](../site/labels.html).

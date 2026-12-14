@@ -61,6 +61,7 @@ PAGE = """<!DOCTYPE html>
           <li><a href="index.html">Home</a></li>
           <li><a href="labels.html">Labels</a></li>
           <li><a href="tour-cards.html">Tour cards</a></li>
+          <li><a href="review-sheet.html">Review sheet</a></li>
           <li><a href="handbook.html" aria-current="page">Handbook</a></li>
         </ul>
       </nav>

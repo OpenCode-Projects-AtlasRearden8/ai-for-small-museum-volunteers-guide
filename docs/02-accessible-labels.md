@@ -159,4 +159,16 @@ Copy this into your project file and tick each line before approval.
 
 Some objects involve slavery, displacement, violence, or grief. AI tends to smooth these stories into vague, cheerful language. Do not let it. Use specific, respectful, verified language. Name what happened when your records support it. Say "enslaved people" rather than "servants" when that is the truth. Ask descendants and community members how they want to be described. For these labels, a human review is not optional.
 
+## Where to check official guidance
+
+Use these public resources to check your own practice. They are not a substitute for a local accessibility reviewer.
+
+- Web Content Accessibility Guidelines (WCAG) 2.2: https://www.w3.org/TR/WCAG22/
+- Smithsonian Accessibility: https://www.si.edu/accessibility
+- Federal plain-language guidelines: https://www.plainlanguage.gov/guidelines/
+- National Park Service Accessibility: https://www.nps.gov/subjects/accessibility/index.htm
+- American Association for State and Local History: https://aaslh.org/
+
+If a label will be permanent, ask someone with low vision, a screen-reader user, or a local accessibility group to review a draft. A short conversation catches more than a checklist.
+
 Next: [Tour Outlines and Tour Cards](03-tour-outlines.md).

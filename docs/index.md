@@ -23,6 +23,7 @@ The printable pages live in the [static site](../site/index.html):
 
 - [Printable exhibit labels](../site/labels.html)
 - [Printable tour cards](../site/tour-cards.html)
+- [Curator review sheet](../site/review-sheet.html)
 
 ## The one promise of this handbook
 
@@ -80,7 +81,7 @@ Set aside thirty minutes before a new exhibit or tour. Put the draft and the acc
 2. **What did we leave out because we could not prove it?** That is a sign the review is working.
 3. **Who might be affected by this wording?** For sensitive objects, ask a descendant or community reviewer.
 
-Run one of the [accuracy drills](07-accuracy-review-drills.md) with your reviewer. It gives you a shared habit and a concrete way to talk about invented facts. Record the reviewer's name and date in your project file, and keep the approved text with the exhibit records.
+Run one of the [accuracy drills](07-accuracy-review-drills.md) with your reviewer. It gives you a shared habit and a concrete way to talk about invented facts. Use the [curator review sheet](../site/review-sheet.html) to record each claim and its source. Keep the signed sheet with the approved text and the exhibit records.
 
 ### Official starting points
 

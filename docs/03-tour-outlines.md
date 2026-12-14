@@ -80,12 +80,101 @@ Avoid questions that embarrass. "Why don't you know?" and "Didn't you learn this
 | 1 | The 1908 fire engine | It was pulled by horses before the town bought a truck. | Neighbors formed a bucket brigade while the fire company raced in. | "What would be hardest about fighting a fire with this?" | The hand-pump handle. |
 | 2 | The general store counter | Farmers traded eggs and butter for flour and nails. | The storekeeper kept a ledger of who owed what until harvest. | "How is this different from shopping today?" | Scratches on the counter from years of use. |
 | 3 | The school desk | One room served all eight grades. | Older students helped younger ones learn to read. | "What would a school day feel like here?" | The inkwell hole. |
-| 4 | The 1950s factory apron | The factory made parts for farm equipment. | Women took these jobs during the war and kept them after. | "What changed for families when work moved indoors?" | The faded name tag. |
+| 4 | The 1950s factory apron | The factory made parts for farm equipment. | Women took these jobs during World War II and kept many of them after. | "What changed for families when work moved indoors?" | The faded name tag. |
 | 5 | The town photograph | The photo shows the square before the highway bypass. | The bypass moved traffic away, and stores closed one by one. | "What would you miss if this square changed?" | The empty storefronts. |
 
 That is a complete tour. It has a through-line, a human story at each stop, and questions that do not require memorizing dates. You can adapt it to your own building in an afternoon.
 
-## Three AI prompts for tour work
+## A sample 30-minute school-tour script
+
+An outline tells you where to go. A script tells you what to say the first few times. Use this script as a model, then make it sound like you. Words in brackets are stage directions, not lines to read aloud. The facts are teaching examples; replace them with your own verified facts.
+
+### Welcome, 0 to 3 minutes
+
+> "Welcome to the Millville Historical Society. My name is ___, and I am a volunteer docent. Today we are going to look at five objects and ask one big question: how did a small town stay alive by making things? Two rules before we start. First, look with your eyes and ask anything. Second, if I am talking too softly, raise your hand. Ready? Let's start with the loudest object in the room."
+
+[Lead the group to the fire engine. Stop walking before you talk.]
+
+### Stop 1: The fire engine, 3 to 8 minutes
+
+> "This is a fire engine from 1908. Before the town bought a truck, horses pulled it. When the alarm sounded, the fire company harnessed the horses and raced to the fire. Neighbors sometimes formed a bucket brigade while they waited."
+
+[Pause. Let them look.]
+
+> "Imagine you are standing on the street in 1908. What would be the hardest part of fighting a fire with this?"
+
+[Take two or three answers. Repeat a short answer so the back row can hear it.]
+
+> "Look for the hand-pump handle. Someone had to work it up and down to push water onto the fire. That was heavy work, and it had to happen fast."
+
+[Transition while walking.] "Our next stop is the store, where people bought the things they could not make at home."
+
+### Stop 2: The general store counter, 8 to 14 minutes
+
+> "This is the counter from the general store. Farmers brought eggs and butter to trade for flour, nails, and cloth. The storekeeper wrote down who owed what and collected after harvest."
+
+> "Why might a storekeeper let a family pay later?"
+
+[Wait. Accept answers about trust, money, harvest, and neighbors.]
+
+> "In a small town, the storekeeper knew every family. Trust was part of the business. Look at the scratches on the counter. Those marks came from years of baskets, tools, and coins."
+
+[Transition.] "Next, we are going to sit where the students sat."
+
+### Stop 3: The school desk, 14 to 20 minutes
+
+> "This desk came from a one-room schoolhouse. One teacher taught all eight grades in the same room. Older students often helped younger ones learn to read."
+
+> "What would a school day feel like here?"
+
+[Let them answer. Ask one follow-up: "What would be hard about it? What would be fun?"]
+
+> "Look for the inkwell hole. Students dipped pens into ink, and mistakes could not be erased like pencil. They had to be careful."
+
+[Transition.] "Now let's look at a job that moved indoors."
+
+### Stop 4: The factory apron, 20 to 26 minutes
+
+> "This apron was worn by a woman who made parts for farm equipment. During World War II, women took factory jobs that had mostly gone to men. Many kept those jobs after the war ended."
+
+> "What changed for a family when a parent worked in a factory?"
+
+[Take answers. Keep the tone curious, not judgmental.]
+
+> "Look for the faded name tag. Someone wore this every day and answered to that name. The work was noisy, repetitive, and important."
+
+[Transition.] "Our last stop is a photograph of the square."
+
+### Stop 5 and close, 26 to 30 minutes
+
+> "This photograph shows the town square before the highway bypass. When the bypass opened, traffic moved away. Stores closed one by one. The buildings are still there, but the crowds are not."
+
+> "What would you miss if this square changed?"
+
+[Take a few answers. Then bring the group back to the big idea.]
+
+> "We started with a question: how did a small town stay alive by making things? You saw a fire engine, a store, a school, a factory, and a square. Which object made the town feel most real to you?"
+
+[Take one or two answers. Thank the teacher and the group.]
+
+> "Thank you for visiting. If you want to keep looking, the photograph album is by the front desk, and your teacher has a sheet of questions for the bus."
+
+### After the tour
+
+Write down one thing that worked and one thing you would change. Add it to the tour file. If a student asked a question you could not answer, look it up before the next group. That note is how the tour gets better.
+
+## Adapt the script by grade level
+
+| Grade | Time | Stops | What changes |
+| --- | --- | --- | --- |
+| K to 2 | 20 minutes | 3 | One idea, sensory look-fors, short sentences, no dates. Sit on the floor or in chairs. Let them touch one safe reproduction. |
+| 3 to 5 | 30 minutes | 5 | Use the full script above. Add compare-and-contrast questions and one map or photograph. |
+| 6 to 8 | 45 minutes | 6 | Add evidence questions: "How do we know?" and "Whose voice is missing?" Read one short primary source. |
+| 9 to 12 | 45 to 60 minutes | 6 or 7 | Add context, competing interpretations, and a short discussion. Ask students to evaluate a source. |
+
+Younger students need fewer words and more looking. Older students need more evidence and more room to argue. The through-line stays the same; the depth changes.
+
+## Four AI prompts for tour work
 
 ### Build a first outline
 
@@ -125,6 +214,17 @@ Tell me:
 Outline: [paste outline]
 ```
 
+### Draft a spoken script
+
+```text
+Turn this tour outline into a spoken script for a volunteer docent.
+Audience: [grade level] on a [30]-minute tour.
+Outline: [paste the through-line, stops, facts, stories, questions, and look-fors]
+Rules: Write the words the docent says out loud, not a summary. Keep each stop to about 90 spoken words. Include a welcome, a transition between stops, and a closing that returns to the through-line. Mark stage directions in square brackets. Do not add facts, names, or dates. End with one sentence the docent can say to thank the group.
+```
+
+Read the script aloud with a timer. Cut any sentence you stumble over. A script that sounds natural in your mouth is better than one that looks perfect on the page.
+
 ## Accessibility on tour
 
 Accessibility is more than a ramp. Check these before the group arrives:
@@ -156,5 +256,17 @@ Accessibility is more than a ramp. Check these before the group arrives:
 - [ ] There is a buffer and a plan for cutting a stop.
 - [ ] A second person has walked the route and timed it.
 - [ ] The teacher has the written outline in advance.
+- [ ] The spoken script has been read aloud and timed.
+- [ ] The script is adapted to the grade level.
+- [ ] The welcome names the through-line, ground rules, and any accessibility notes.
+
+## Where to check official guidance
+
+- National Park Service Accessibility: https://www.nps.gov/subjects/accessibility/index.htm
+- American Association for State and Local History: https://aaslh.org/
+- National Council on Public History: https://ncph.org/
+- Web Content Accessibility Guidelines (WCAG) 2.2: https://www.w3.org/TR/WCAG22/
+
+Ask the teacher about mobility, hearing, vision, sensory, language, and cognitive needs before the visit. A five-minute conversation prevents most tour-day surprises.
 
 Next: [Collection Notes](04-collection-notes.md).
