@@ -1,0 +1,1366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The complete Small Museum AI Handbook: plain-English help for volunteer docents and one-person historical societies.">
+  <title>The Handbook | The Small Museum AI Handbook</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header no-print">
+    <div class="wrap">
+      <p class="brand"><a href="index.html">The Small Museum AI Handbook</a></p>
+      <nav class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="labels.html">Labels</a></li>
+          <li><a href="tour-cards.html">Tour cards</a></li>
+          <li><a href="handbook.html" aria-current="page">Handbook</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <p class="eyebrow no-print">The complete handbook</p>
+      <h1>The Small Museum AI Handbook</h1>
+      <p class="lede no-print">Read the whole manual on one page. The Markdown source lives in <a href="../docs/index.md">docs/</a> and the printable tools are on the <a href="labels.html">label</a> and <a href="tour-cards.html">tour-card</a> pages.</p>
+      <article class="handbook" id="top">
+<p>You are the whole exhibits department. You write the labels, lead the school tours, keep the collection notes, chase the grants, and fold the newsletter. You are doing this on a Tuesday night after work, with a cup of tea and a stack of old photographs. This handbook is for you.</p>
+<p>It is not a book about robots taking over museums. It is a practical, friendly guide to using AI as a drafting partner while you stay the curator of record. AI can help you get from a blank page to a rough draft in minutes. It cannot know your town, your donors, or your objects. You do.</p>
+<h2 id="what-is-inside">What is inside</h2>
+<table>
+<thead>
+<tr>
+<th>Guide</th>
+<th>What it helps you do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#before-you-start">Before You Start</a></td>
+<td>Learn the four-step loop, privacy rules, and what AI should never decide.</td>
+</tr>
+<tr>
+<td><a href="#accessible-exhibit-labels">Accessible Exhibit Labels</a></td>
+<td>Draft short, clear, welcoming labels and alt text.</td>
+</tr>
+<tr>
+<td><a href="#tour-outlines-and-tour-cards">Tour Outlines and Tour Cards</a></td>
+<td>Build 30, 45, and 60-minute tours with a through-line and good questions.</td>
+</tr>
+<tr>
+<td><a href="#collection-notes">Collection Notes</a></td>
+<td>Tidy accession records and provenance summaries without inventing facts.</td>
+</tr>
+<tr>
+<td><a href="#grant-checklists">Grant Checklists</a></td>
+<td>Turn a funder's questions into a clear need statement, project plan, and budget narrative.</td>
+</tr>
+<tr>
+<td><a href="#newsletters">Newsletters</a></td>
+<td>Write a warm, scannable member newsletter from a blank page.</td>
+</tr>
+<tr>
+<td><a href="#accuracy-review-drills">Accuracy-Review Drills</a></td>
+<td>Practice catching invented facts, wrong dates, and accessibility misses.</td>
+</tr>
+<tr>
+<td><a href="#templates-and-printables">Templates and Printables</a></td>
+<td>Print labels and tour cards from the included static site.</td>
+</tr>
+</tbody>
+</table>
+<p>The printable pages live in the <a href="index.html">static site</a>:</p>
+<ul>
+<li><a href="labels.html">Printable exhibit labels</a></li>
+<li><a href="tour-cards.html">Printable tour cards</a></li>
+</ul>
+<h2 id="the-one-promise-of-this-handbook">The one promise of this handbook</h2>
+<p><strong>AI drafts. You verify. A human approves.</strong></p>
+<p>Everything here is built around that loop. If you remember nothing else, remember the loop. It keeps your exhibits honest, your tours grounded, and your grant applications out of trouble.</p>
+<h2 id="who-this-is-for">Who this is for</h2>
+<p>This handbook is written for:</p>
+<ul>
+<li>Volunteer docents at a local historical society, house museum, or county museum.</li>
+<li>A director or curator who is also the entire paid staff.</li>
+<li>A board member who got handed the newsletter because nobody else would do it.</li>
+<li>A volunteer who is comfortable with email and a web browser but has never used an AI tool before.</li>
+</ul>
+<p>You do not need to be technical. You do not need to buy software. You do not need to connect anything to your collection database. A free chatbot in a browser is enough to start, and every prompt in this handbook works with a general-purpose assistant.</p>
+<h2 id="how-to-use-it">How to use it</h2>
+<ol>
+<li>Read <a href="#before-you-start">Before You Start</a>. It takes about fifteen minutes and prevents most mistakes.</li>
+<li>Pick the job that is due first: a label, a tour, a grant, or a newsletter.</li>
+<li>Copy the prompt from that guide. Replace the bracketed parts with your own facts.</li>
+<li>Run the draft through the review checklist at the end of the guide.</li>
+<li>Print the templates from the <a href="index.html">static site</a> when you need them.</li>
+</ol>
+<p>You can read the guides in any order. Each one stands alone, and each one ends with a checklist you can copy into your own notes.</p>
+<h2 id="a-quick-first-win">A quick first win</h2>
+<p>If you want to see the method work before you read anything else, try this. Take one object you know well. Fill in this sentence in your own words:</p>
+<blockquote>
+<p>This is a <strong>[object]</strong> from <strong>[place and rough date]</strong>. It mattered because <strong>[one human reason]</strong>. Visitors should notice <strong>[one detail they can see]</strong>.</p>
+</blockquote>
+<p>That is the skeleton of a good label. AI is good at helping you turn that skeleton into polished sentences. It is bad at supplying the facts inside the brackets. Keep the facts, borrow the polish.</p>
+<h2 id="what-this-handbook-will-not-do">What this handbook will not do</h2>
+<ul>
+<li>It will not tell you that an AI answer is correct. Only a source can do that.</li>
+<li>It will not replace your collections policy, your rights review, or your board's approval process.</li>
+<li>It will not ask you to upload private donor information, photographs of living people, or unpublished provenance to a chatbot.</li>
+<li>It will not give legal, tax, or medical advice. For those, ask a qualified professional.</li>
+</ul>
+<h2 id="a-note-on-sources-and-review">A note on sources and review</h2>
+<p>The guidance here is aligned with public resources from the American Association for State and Local History (AASLH), the National Council on Public History (NCPH), the Smithsonian's accessibility program, the Web Content Accessibility Guidelines (WCAG) 2.2, and the plain-language guidance at plainlanguage.gov. The accuracy drills are original teaching material.</p>
+<p>Official guidance changes. Local facts change faster. Before you publish a label, tour, or grant, have a second person check names, dates, donors, and rights against your own records. That second person is your curator, your board's history chair, or a trusted volunteer. It does not have to be an expert. It has to be someone who will say, "Where did we get that?"</p>
+<h3 id="a-curator-review-you-can-actually-do">A curator review you can actually do</h3>
+<p>Set aside thirty minutes before a new exhibit or tour. Put the draft and the accession file on the same table. Walk through three questions for every label and stop:</p>
+<ol>
+<li><strong>What is the source for this claim?</strong> Point to the deed, catalog record, newspaper, or interview.</li>
+<li><strong>What did we leave out because we could not prove it?</strong> That is a sign the review is working.</li>
+<li><strong>Who might be affected by this wording?</strong> For sensitive objects, ask a descendant or community reviewer.</li>
+</ol>
+<p>Run one of the <a href="#accuracy-review-drills">accuracy drills</a> with your reviewer. It gives you a shared habit and a concrete way to talk about invented facts. Record the reviewer's name and date in your project file, and keep the approved text with the exhibit records.</p>
+<h3 id="official-starting-points">Official starting points</h3>
+<p>These are public resources you can check against your own practice. Read the current version on the official site.</p>
+<ul>
+<li>American Association for State and Local History: https://aaslh.org/</li>
+<li>National Council on Public History: https://ncph.org/</li>
+<li>Smithsonian Accessibility: https://www.si.edu/accessibility</li>
+<li>Web Content Accessibility Guidelines (WCAG) 2.2: https://www.w3.org/TR/WCAG22/</li>
+<li>Federal plain-language guidelines: https://www.plainlanguage.gov/guidelines/</li>
+<li>Institute of Museum and Library Services: https://www.imls.gov/</li>
+<li>National Endowment for the Humanities grants: https://www.neh.gov/grants</li>
+</ul>
+<h2 id="a-word-of-encouragement">A word of encouragement</h2>
+<p>Small museums are kept alive by people who care about a place and its stories. AI does not care about your town. You do. Used well, AI buys you back the hours you would have spent staring at a blank page, so you can spend them on the part only you can do: choosing which stories matter and making sure they are true.</p>
+<p>Start with one label. Then one tour stop. Then one grant sentence. Small steps, checked carefully, add up to a museum that feels welcoming and tells the truth.</p>
+<p>Ready? Begin with <a href="#before-you-start">Before You Start</a>.</p>
+<hr />
+<h2 id="before-you-start">Before You Start</h2>
+<p>This guide sets the ground rules. Fifteen minutes here will save you a week of corrections later. None of it is complicated. It is mostly common sense plus one habit: check before you publish.</p>
+<h3 id="what-ai-is-good-at">What AI is good at</h3>
+<p>A general-purpose AI assistant is a fast, tireless writing partner. For small museums, it is useful for:</p>
+<ul>
+<li>Turning a pile of notes into a first draft.</li>
+<li>Shortening a paragraph that grew too long.</li>
+<li>Offering three ways to phrase the same idea.</li>
+<li>Explaining a term in plain language so you can decide whether to use it.</li>
+<li>Building a checklist from a set of instructions.</li>
+<li>Reformatting facts you supply into a table, a card, or a label.</li>
+<li>Suggesting questions a visitor might ask.</li>
+</ul>
+<p>Think of it as a volunteer who has read a lot of books but has never been to your museum. It can write fluently. It cannot tell your object from a similar one in a book.</p>
+<h3 id="what-ai-cannot-do">What AI cannot do</h3>
+<p>An AI assistant does <strong>not</strong> know:</p>
+<ul>
+<li>Which object is in front of you.</li>
+<li>What your accession records say.</li>
+<li>Who donated an item or when.</li>
+<li>Whether a local story is true.</li>
+<li>What your board has approved.</li>
+<li>What a funder will fund.</li>
+<li>Whether you have permission to publish a photograph.</li>
+</ul>
+<p>It will still produce confident-sounding sentences about all of these things. That is the central risk. Fluent writing feels authoritative even when it is wrong. Your job is to supply the facts and verify the claims.</p>
+<h3 id="the-four-step-loop">The four-step loop</h3>
+<p>Use this loop for every task in this handbook.</p>
+<h4 id="1-draft">1. Draft</h4>
+<p>Give the AI your facts and a clear job. Be specific about the audience, the length, and the tone. Save the output in a working file.</p>
+<h4 id="2-check">2. Check</h4>
+<p>Compare every name, date, number, and object description against a real source: your accession record, a deed, a newspaper, a photograph, an oral history, or a published history. Mark anything you cannot verify.</p>
+<h4 id="3-edit">3. Edit</h4>
+<p>Rewrite in your own voice. Cut anything you cannot support. Add the local detail only you know. Fix the reading level and the accessibility issues.</p>
+<h4 id="4-approve">4. Approve</h4>
+<p>Have a second person review the final text. Record who approved it and when. Publish.</p>
+<p>The loop is deliberately human at both ends. AI sits in the middle, where it is useful.</p>
+<h3 id="a-reusable-prompt-frame">A reusable prompt frame</h3>
+<p>Nearly every prompt in this handbook follows the same frame. You can build your own:</p>
+<pre><code class="language-text">You are helping a small historical society write for the public.
+Audience: [who will read this]
+Goal: [what they should understand or do]
+Length: [word count or time]
+Tone: warm, plain English, no hype
+Facts I can verify: [paste your notes]
+Rules: Do not add names, dates, statistics, or claims that are not in my notes.
+Ask me for anything missing. Then give me one draft.
+</code></pre>
+<p>The line about not adding facts is not a guarantee. Models sometimes ignore it. That is why step 2 exists. Still, it reduces invented details.</p>
+<h3 id="privacy-and-permissions">Privacy and permissions</h3>
+<p>Do not paste the following into a public chatbot:</p>
+<ul>
+<li>Names, addresses, phone numbers, or emails of donors, volunteers, or visitors.</li>
+<li>Unpublished provenance, especially for items with unclear ownership.</li>
+<li>Appraisal values, insurance details, or donor restrictions.</li>
+<li>Photographs of living people or of culturally sensitive objects.</li>
+<li>Anything covered by a confidentiality agreement.</li>
+<li>Login credentials, API keys, or account numbers.</li>
+</ul>
+<p>If you need help writing about a person, replace the name with a role: "a local farm family" or "the donor." Add the real name back only in your own files, after the draft is checked.</p>
+<p>If you need help with a photograph, describe it in words instead of uploading it. For example: "A black-and-white photograph of six women in aprons standing behind a table of canned goods, circa 1940s, taken in a church basement." That description is enough for a caption draft and carries no privacy risk.</p>
+<p>Check your organization's own policy first. If your board has not adopted one, propose a short one: "Staff and volunteers may use AI for drafting. No private donor or visitor data may be entered into AI tools. All public text is reviewed by a second person before publication." That sentence is a good start.</p>
+<h3 id="disclosure">Disclosure</h3>
+<p>You do not usually need to announce "this label was drafted with AI" on every sign. You do need to follow your organization's policy and any funder's rules. Some funders ask whether AI was used in preparing a proposal. Answer honestly.</p>
+<p>A simple internal practice is better than a public disclaimer: keep a short note in your project file that says which parts were AI-assisted and who verified them. If a visitor, reporter, or board member asks, you can answer clearly.</p>
+<h3 id="watch-for-these-failure-modes">Watch for these failure modes</h3>
+<ul>
+<li><strong>Invented specifics.</strong> A donor name, a date, a measurement, or a "first in the county" claim that was not in your notes.</li>
+<li><strong>False confidence.</strong> The draft sounds sure even when it is guessing.</li>
+<li><strong>Generic filler.</strong> Sentences that could describe any museum anywhere.</li>
+<li><strong>Jargon creep.</strong> Words like "material culture," "interpretive framework," or "provenance" used without explanation.</li>
+<li><strong>Accessibility misses.</strong> Small type, low contrast, long paragraphs, no alt text, no plain-language version.</li>
+<li><strong>Citation ghosts.</strong> A source that sounds real but cannot be found. Never publish a citation you have not opened yourself.</li>
+</ul>
+<h3 id="a-fifteen-minute-first-exercise">A fifteen-minute first exercise</h3>
+<p>Pick one object on display. Write down five facts you can verify:</p>
+<ol>
+<li>What it is.</li>
+<li>What it is made of.</li>
+<li>Roughly when it was made or used.</li>
+<li>Who used it and for what.</li>
+<li>One detail a visitor can see.</li>
+</ol>
+<p>Now ask the AI:</p>
+<pre><code class="language-text">Here are five verified facts about one museum object. Write a 45-word exhibit label for a general visitor.
+Facts: [paste the five facts]
+Audience: adults and older children, reading level about 8th grade
+Tone: warm and plain
+Rules: Use only these facts. Do not add dates, names, or claims. End with one detail visitors can look for.
+</code></pre>
+<p>Compare the draft to your facts. Cross out anything new. That cross-out is the whole method in miniature.</p>
+<h3 id="when-to-stop-and-ask-a-person">When to stop and ask a person</h3>
+<p>Pause and consult your curator, board, or a qualified professional when a draft touches:</p>
+<ul>
+<li>Ownership, repatriation, or cultural sensitivity.</li>
+<li>Copyright and image rights.</li>
+<li>Appraisals, insurance, or tax.</li>
+<li>Grants with legal certifications.</li>
+<li>Anything about a living person's privacy.</li>
+<li>Local facts that no one on your team can confirm.</li>
+</ul>
+<p>AI is a drafting tool, not an authority. The moment a task needs judgment, a person makes the call.</p>
+<h3 id="a-short-checklist-before-you-move-on">A short checklist before you move on</h3>
+<ul>
+<li><span class="box" aria-hidden="true"></span> I know the four-step loop: Draft, Check, Edit, Approve.</li>
+<li><span class="box" aria-hidden="true"></span> I will not paste private donor or visitor data into an AI tool.</li>
+<li><span class="box" aria-hidden="true"></span> I will verify every name, date, number, and object claim.</li>
+<li><span class="box" aria-hidden="true"></span> I will have a second person approve public text.</li>
+<li><span class="box" aria-hidden="true"></span> I know which tasks need a curator or professional.</li>
+</ul>
+<p>Next: <a href="#accessible-exhibit-labels">Accessible Exhibit Labels</a>.</p>
+<hr />
+<h2 id="accessible-exhibit-labels">Accessible Exhibit Labels</h2>
+<p>A good label answers three questions in a few seconds: <strong>What is this? Why does it matter? What should I notice?</strong> If a visitor has to work to find those answers, the label is not done yet.</p>
+<p>Accessibility is not a separate project you do at the end. Clear writing, large type, good contrast, and a plain description of what an object looks and feels like are the same work as writing a good label. This guide shows you how to draft one with AI and how to check it before it goes on the wall.</p>
+<h3 id="why-labels-fail">Why labels fail</h3>
+<p>Most weak labels fail in one of five ways:</p>
+<ol>
+<li><strong>They start with the object's official name.</strong> "Wooden butter churn, accession 1987.14.2" tells a visitor nothing they can use.</li>
+<li><strong>They assume knowledge.</strong> "This is an example of early industrial dairy production" assumes the visitor knows what that means and why it matters here.</li>
+<li><strong>They are too long.</strong> A wall label is read standing up. Forty to eighty words is usually enough for an object label. Long paragraphs get skipped.</li>
+<li><strong>They describe the label, not the object.</strong> "This label discusses the history of dairy farming" is about the text, not the thing in the case.</li>
+<li><strong>They are not accessible.</strong> Small type, low contrast, no alt text, no tactile or sensory description, and no plain-language version leave people out.</li>
+</ol>
+<h3 id="the-three-part-label-formula">The three-part label formula</h3>
+<p>Use this structure for object labels:</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Job</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it is</td>
+<td>Name the object in plain words and place it in time and place.</td>
+<td>"Hand-cranked butter churn, used on a farm near Millville in the 1890s."</td>
+</tr>
+<tr>
+<td>Why it matters</td>
+<td>Give one human reason it mattered to the people who used it.</td>
+<td>"Before refrigerators, butter had to be made and sold within days, so churning was a weekly chore that helped pay the household bills."</td>
+</tr>
+<tr>
+<td>What to notice</td>
+<td>Point to one visible detail.</td>
+<td>"Look for the worn wooden handle, smoothed by years of turning."</td>
+</tr>
+</tbody>
+</table>
+<p>That is the whole skeleton. It works for a quilt, a fire engine, a letter, a photograph, or a piece of farm equipment. AI can help you fill it in, but you supply the facts.</p>
+<h3 id="word-budgets-and-type-sizes">Word budgets and type sizes</h3>
+<p>Use these as starting points, then follow your own exhibition designer or accessibility reviewer.</p>
+<ul>
+<li><strong>Object label:</strong> 40 to 80 words.</li>
+<li><strong>Title:</strong> 3 to 6 words.</li>
+<li><strong>Intro panel:</strong> 100 to 150 words.</li>
+<li><strong>Section panel:</strong> 150 to 250 words, broken into short paragraphs.</li>
+<li><strong>Tour card:</strong> 60 to 100 words per stop.</li>
+</ul>
+<p>For type, bigger is better than you think. Many museums use at least 16- to 18-point text for body copy and 24-point or larger for titles. Our large printable label uses 18-point body text; use it for wall labels and visitors with low vision. Contrast should be strong: dark text on a light background, or light text on a dark background, not mid-gray on beige. Avoid all-caps paragraphs; they are harder to read and can feel like shouting.</p>
+<p>If your label will be read by children, people with low vision, or people standing at a distance, increase the size again and cut the word count.</p>
+<h3 id="plain-language-rules">Plain-language rules</h3>
+<p>Plain language is not childish language. It is respectful language that more people can understand the first time.</p>
+<table>
+<thead>
+<tr>
+<th>Instead of</th>
+<th>Try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"Utilized for the purpose of"</td>
+<td>"Used to"</td>
+</tr>
+<tr>
+<td>"Prior to"</td>
+<td>"Before"</td>
+</tr>
+<tr>
+<td>"Approximately"</td>
+<td>"About"</td>
+</tr>
+<tr>
+<td>"Demonstrates"</td>
+<td>"Shows"</td>
+</tr>
+<tr>
+<td>"Material culture"</td>
+<td>"Objects people made and used"</td>
+</tr>
+<tr>
+<td>"Provenance"</td>
+<td>"Where it came from and who owned it"</td>
+</tr>
+<tr>
+<td>"Interpretive text"</td>
+<td>"Label"</td>
+</tr>
+<tr>
+<td>"Patrons"</td>
+<td>"Visitors"</td>
+</tr>
+<tr>
+<td>"Utilize"</td>
+<td>"Use"</td>
+</tr>
+</tbody>
+</table>
+<p>Other habits:</p>
+<ul>
+<li>Prefer the active voice: "The Hendersons ran the mill," not "The mill was operated by the Hendersons."</li>
+<li>Keep sentences under about 20 words.</li>
+<li>Define any term a first-time visitor might not know, in the same sentence.</li>
+<li>Use numbers and dates people can picture: "about 1890," "a two-story house," "twelve miles."</li>
+<li>Read the draft aloud. If you run out of breath, cut it.</li>
+</ul>
+<p>A useful target is an 8th-grade reading level for general labels, and 5th to 6th grade for family or children's labels. Most word processors can show a readability score. Ask the AI to simplify, then judge the result yourself.</p>
+<h3 id="describe-do-not-decorate">Describe, do not decorate</h3>
+<p>Visitors who cannot see an object depend on your words. Good description is concrete:</p>
+<ul>
+<li><strong>Size:</strong> "about the size of a loaf of bread."</li>
+<li><strong>Material:</strong> "smooth, cool cast iron."</li>
+<li><strong>Texture:</strong> "the cloth is rough and slightly stiff."</li>
+<li><strong>Color:</strong> "faded blue with white stitching."</li>
+<li><strong>Wear:</strong> "a chip on the left rim."</li>
+<li><strong>Smell or sound, when safe and relevant:</strong> "it smells faintly of machine oil" or "the bell makes a flat, tinny sound."</li>
+</ul>
+<p>Avoid vague praise: "beautiful," "stunning," "exquisite." They tell the visitor how to feel instead of what is there.</p>
+<h3 id="alt-text-for-images">Alt text for images</h3>
+<p>Alt text is the short description read aloud by screen readers. It is not a caption and it is not keyword stuffing.</p>
+<ul>
+<li><strong>Describe the image, not the file.</strong> "Black-and-white photo of four children standing beside a horse-drawn plow" is good.</li>
+<li><strong>Keep it short.</strong> One or two sentences for most images.</li>
+<li><strong>Skip "image of" or "photo of"</strong> unless the medium matters; screen readers already announce that it is an image.</li>
+<li><strong>Do not repeat the caption word for word.</strong> The caption adds context; alt text describes what is visible.</li>
+<li><strong>For decorative images,</strong> use empty alt text so screen readers skip them.</li>
+<li><strong>For complex maps or diagrams,</strong> give a short alt text and a longer text description nearby.</li>
+</ul>
+<p>You can ask AI to draft alt text from a description you write. Do not upload a photo of identifiable people without permission. Describe it in words instead.</p>
+<h3 id="three-prompts-you-can-use">Three prompts you can use</h3>
+<h4 id="prompt-1-first-draft-from-verified-facts">Prompt 1: First draft from verified facts</h4>
+<pre><code class="language-text">You are helping a small historical society write an exhibit label.
+Audience: general visitors, including older adults and families; reading level about 8th grade.
+Length: 50 to 70 words.
+Facts I can verify: [list 4 to 6 facts]
+Rules: Use only these facts. Do not invent names, dates, or claims. Write three short sentences: what it is, why it mattered, and one detail to notice. Use plain English and the active voice.
+</code></pre>
+<h4 id="prompt-2-simplify-an-existing-draft">Prompt 2: Simplify an existing draft</h4>
+<pre><code class="language-text">Rewrite the label below for a general visitor at an 8th-grade reading level. Keep every fact. Do not add new facts. Shorten sentences, replace jargon, and keep it under 70 words. Show me the rewrite and then list any words you think still need explaining.
+Label: [paste your draft]
+</code></pre>
+<h4 id="prompt-3-accessibility-review">Prompt 3: Accessibility review</h4>
+<pre><code class="language-text">Review this label for accessibility. Do not rewrite it yet. Tell me:
+1. Any jargon that needs a plain-language swap.
+2. Any sentence over 20 words.
+3. Any claim that needs a source.
+4. Whether it describes what a visitor can actually see.
+5. A rough reading level.
+Label: [paste your draft]
+</code></pre>
+<p>Use the third prompt as a second pair of eyes, not as a final judge. You still decide.</p>
+<h3 id="before-and-after-a-butter-churn">Before and after: a butter churn</h3>
+<p><strong>Before</strong></p>
+<blockquote>
+<p>Accession 1987.14.2. Wooden barrel churn with iron crank, utilized in dairy production. This artifact demonstrates the material culture of regional agriculture and the transition to industrialized foodways.</p>
+</blockquote>
+<p><strong>After</strong></p>
+<blockquote>
+<p><strong>Butter churn, about 1890</strong>
+A farm family near Millville used this wooden churn to turn cream into butter. Before home refrigerators, butter was made fresh and sold within days, so churning was a weekly chore that helped pay the bills. Look for the worn handle, smoothed by years of turning.</p>
+</blockquote>
+<p>Why the second one works: it names the object plainly, gives one human reason it mattered, points to something visible, and defines its terms by showing instead of telling.</p>
+<h3 id="label-review-checklist">Label review checklist</h3>
+<p>Copy this into your project file and tick each line before approval.</p>
+<ul>
+<li><span class="box" aria-hidden="true"></span> Title is 3 to 6 plain words.</li>
+<li><span class="box" aria-hidden="true"></span> Label is 40 to 80 words unless there is a documented reason to go longer.</li>
+<li><span class="box" aria-hidden="true"></span> It says what the object is, why it mattered, and what to notice.</li>
+<li><span class="box" aria-hidden="true"></span> Every name, date, and number is checked against a source.</li>
+<li><span class="box" aria-hidden="true"></span> No claim was added by the AI that is not in my notes.</li>
+<li><span class="box" aria-hidden="true"></span> Jargon is removed or explained.</li>
+<li><span class="box" aria-hidden="true"></span> Sentences are mostly under 20 words.</li>
+<li><span class="box" aria-hidden="true"></span> The active voice is used where possible.</li>
+<li><span class="box" aria-hidden="true"></span> Body text is at least 16 to 18 point and contrast is strong.</li>
+<li><span class="box" aria-hidden="true"></span> The description covers size, material, and one sensory detail.</li>
+<li><span class="box" aria-hidden="true"></span> Images have useful alt text.</li>
+<li><span class="box" aria-hidden="true"></span> A second person has read it aloud and approved it.</li>
+</ul>
+<h3 id="a-note-on-labels-for-sensitive-objects">A note on labels for sensitive objects</h3>
+<p>Some objects involve slavery, displacement, violence, or grief. AI tends to smooth these stories into vague, cheerful language. Do not let it. Use specific, respectful, verified language. Name what happened when your records support it. Say "enslaved people" rather than "servants" when that is the truth. Ask descendants and community members how they want to be described. For these labels, a human review is not optional.</p>
+<p>Next: <a href="#tour-outlines-and-tour-cards">Tour Outlines and Tour Cards</a>.</p>
+<hr />
+<h2 id="tour-outlines-and-tour-cards">Tour Outlines and Tour Cards</h2>
+<p>A school group arrives in twenty minutes. You have a building full of objects and a head full of stories. The fastest way to turn that into a tour that works is a simple outline and a set of stop cards. This guide shows you how to build both, with AI doing the first draft and you doing the judgment.</p>
+<h3 id="start-with-one-big-idea">Start with one big idea</h3>
+<p>A tour is not a list of objects. It is an argument with a beginning, a middle, and an end. Decide the one thing you want visitors to leave knowing. Write it as one sentence.</p>
+<p>Examples:</p>
+<ul>
+<li>"Our town grew because the railroad made it a shipping stop, and that changed who lived here."</li>
+<li>"Every object in this room was made or used by someone whose name we mostly do not know."</li>
+<li>"Work in this county moved from farms to factories and back again."</li>
+</ul>
+<p>Every stop should serve that sentence. If a stop does not, cut it or move it. A shorter tour with a clear idea beats a longer tour with no shape.</p>
+<p>You can use AI to help you find the through-line:</p>
+<pre><code class="language-text">Here are the objects and stories I want to include on a 30-minute school tour: [list].
+The audience is 4th graders. Propose three possible one-sentence through-lines for the tour. For each, name which objects fit and which do not. Do not invent facts.
+</code></pre>
+<p>Pick the through-line that fits your objects and your audience. You make the choice.</p>
+<h3 id="tour-shapes-that-fit-real-time-slots">Tour shapes that fit real time slots</h3>
+<p>These are starting points. Leave room for walking, questions, and bathroom reminders.</p>
+<h4 id="30-minutes-five-stops">30 minutes: five stops</h4>
+<table>
+<thead>
+<tr>
+<th>Minute</th>
+<th>Stop</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 to 3</td>
+<td>Welcome</td>
+<td>Set the through-line and two ground rules.</td>
+</tr>
+<tr>
+<td>3 to 8</td>
+<td>Stop 1</td>
+<td>A big, visual object that hooks attention.</td>
+</tr>
+<tr>
+<td>8 to 14</td>
+<td>Stop 2</td>
+<td>A human story with one object.</td>
+</tr>
+<tr>
+<td>14 to 20</td>
+<td>Stop 3</td>
+<td>Something visitors can imagine using.</td>
+</tr>
+<tr>
+<td>20 to 26</td>
+<td>Stop 4</td>
+<td>A change over time: then and now.</td>
+</tr>
+<tr>
+<td>26 to 30</td>
+<td>Stop 5 and close</td>
+<td>A small object that brings the idea home.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="45-minutes-six-stops-plus-a-question-break">45 minutes: six stops plus a question break</h4>
+<p>Add one stop and a three-minute pause where students ask anything. Put the pause after the third stop, when attention starts to drift.</p>
+<h4 id="60-minutes-seven-stops-plus-a-short-activity">60 minutes: seven stops plus a short activity</h4>
+<p>Add a hands-on moment: a reproduction to touch, a photograph to compare, or a two-minute "turn to a partner and describe what you notice" prompt. Do not add more talking. Add doing.</p>
+<h3 id="the-five-part-stop-card">The five-part stop card</h3>
+<p>A stop card is a single page you can hold in your hand. It keeps you from rambling and helps a substitute docent give the same tour. Use this structure:</p>
+<ol>
+<li><strong>Stop name and object.</strong> Short and specific.</li>
+<li><strong>One fact.</strong> The single thing you must say. Checked against a source.</li>
+<li><strong>One story.</strong> A person, a moment, or a small drama.</li>
+<li><strong>One question.</strong> Open-ended, with no single right answer.</li>
+<li><strong>Look-for.</strong> Something visible that visitors can find.</li>
+</ol>
+<p>The <a href="tour-cards.html">printable tour cards</a> follow this structure. Print them on card stock, cut them apart, and fill them in by hand or in a browser before printing.</p>
+<h3 id="writing-questions-that-work">Writing questions that work</h3>
+<p>Closed questions get one-word answers: "Is this old?" Open questions invite thinking: "What would you have needed to make this work?" "Who do you think did the hardest part of this job?" "What is missing from this picture?"</p>
+<p>Good tour questions:</p>
+<ul>
+<li>Have more than one reasonable answer.</li>
+<li>Connect to something visitors can see right now.</li>
+<li>Are answerable in under a minute.</li>
+<li>Do not quiz people on dates.</li>
+</ul>
+<p>Avoid questions that embarrass. "Why don't you know?" and "Didn't you learn this in school?" shut people down. Try "What do you notice first?" instead.</p>
+<h3 id="a-sample-30-minute-tour-outline">A sample 30-minute tour outline</h3>
+<p><strong>Big idea:</strong> "A small town stayed alive by making things, and the objects here show the work."</p>
+<table>
+<thead>
+<tr>
+<th>Stop</th>
+<th>Object</th>
+<th>Fact</th>
+<th>Story</th>
+<th>Question</th>
+<th>Look-for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>The 1908 fire engine</td>
+<td>It was pulled by horses before the town bought a truck.</td>
+<td>Neighbors formed a bucket brigade while the fire company raced in.</td>
+<td>"What would be hardest about fighting a fire with this?"</td>
+<td>The hand-pump handle.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>The general store counter</td>
+<td>Farmers traded eggs and butter for flour and nails.</td>
+<td>The storekeeper kept a ledger of who owed what until harvest.</td>
+<td>"How is this different from shopping today?"</td>
+<td>Scratches on the counter from years of use.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>The school desk</td>
+<td>One room served all eight grades.</td>
+<td>Older students helped younger ones learn to read.</td>
+<td>"What would a school day feel like here?"</td>
+<td>The inkwell hole.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>The 1950s factory apron</td>
+<td>The factory made parts for farm equipment.</td>
+<td>Women took these jobs during the war and kept them after.</td>
+<td>"What changed for families when work moved indoors?"</td>
+<td>The faded name tag.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>The town photograph</td>
+<td>The photo shows the square before the highway bypass.</td>
+<td>The bypass moved traffic away, and stores closed one by one.</td>
+<td>"What would you miss if this square changed?"</td>
+<td>The empty storefronts.</td>
+</tr>
+</tbody>
+</table>
+<p>That is a complete tour. It has a through-line, a human story at each stop, and questions that do not require memorizing dates. You can adapt it to your own building in an afternoon.</p>
+<h3 id="three-ai-prompts-for-tour-work">Three AI prompts for tour work</h3>
+<h4 id="build-a-first-outline">Build a first outline</h4>
+<pre><code class="language-text">You are helping a volunteer docent plan a 30-minute tour for 4th graders at a small local history museum.
+Through-line: [your one sentence]
+Stops I can use: [list objects and one fact each]
+For each of five stops, give me: stop name, one fact, one short human story, one open-ended question, and one thing visitors can see.
+Rules: Use only the facts I gave you. Do not invent names or dates. Keep each stop to 60 words.
+</code></pre>
+<h4 id="turn-facts-into-a-stop-card">Turn facts into a stop card</h4>
+<pre><code class="language-text">Write a tour stop card for this object.
+Audience: 4th graders on a 30-minute tour.
+Verified facts: [paste 3 to 5 facts]
+Format:
+- Stop name
+- One fact (one sentence)
+- One story (two sentences)
+- One open question
+- One look-for detail
+Keep the whole card under 90 words. Use plain English. Do not add facts.
+</code></pre>
+<h4 id="check-the-tour-for-accessibility">Check the tour for accessibility</h4>
+<pre><code class="language-text">Review this tour outline for accessibility and pacing for 4th graders.
+Tell me:
+1. Where attention is likely to drop.
+2. Which stops need a visual, tactile, or movement option.
+3. Which words need explaining.
+4. Whether any stop asks visitors to stand too long.
+5. A shorter version if the tour runs long.
+Outline: [paste outline]
+</code></pre>
+<h3 id="accessibility-on-tour">Accessibility on tour</h3>
+<p>Accessibility is more than a ramp. Check these before the group arrives:</p>
+<ul>
+<li><strong>Mobility:</strong> Can everyone reach every stop? Is there a place to sit? Is the route free of trip hazards? If not, plan an alternate path and say so in the welcome.</li>
+<li><strong>Hearing:</strong> Speak facing the group. Do not talk while walking. Repeat questions from the back. Ask the teacher whether anyone needs an interpreter or a written outline.</li>
+<li><strong>Vision:</strong> Describe objects out loud. Offer a tactile reproduction when you have one. Do not rely on pointing only.</li>
+<li><strong>Sensory:</strong> Warn the group before a loud demonstration. Offer a quiet corner. Keep group size manageable.</li>
+<li><strong>Cognitive:</strong> Use short sentences, one idea at a time, and a clear structure. Give the through-line at the start and repeat it at the end.</li>
+<li><strong>Language:</strong> Ask the teacher in advance about language needs. Have a one-page written outline ready.</li>
+</ul>
+<h3 id="pacing-tips">Pacing tips</h3>
+<ul>
+<li>Start on time and end on time. Teachers remember.</li>
+<li>Aim for about four minutes per stop for 4th graders, less for younger children.</li>
+<li>Build in a two-minute buffer. Something always takes longer.</li>
+<li>If you are running late, cut a stop rather than rushing every stop.</li>
+<li>End with a question, not a summary. "What will you remember?" is better than "So that was our tour."</li>
+</ul>
+<h3 id="tour-review-checklist">Tour review checklist</h3>
+<ul>
+<li><span class="box" aria-hidden="true"></span> The tour has one clear through-line.</li>
+<li><span class="box" aria-hidden="true"></span> Every stop serves the through-line.</li>
+<li><span class="box" aria-hidden="true"></span> There are five to seven stops for the time slot.</li>
+<li><span class="box" aria-hidden="true"></span> Each stop has one verified fact, one story, one question, and one look-for.</li>
+<li><span class="box" aria-hidden="true"></span> Questions are open-ended and kind.</li>
+<li><span class="box" aria-hidden="true"></span> The route is accessible, or an alternate is planned.</li>
+<li><span class="box" aria-hidden="true"></span> The welcome names the through-line and any ground rules.</li>
+<li><span class="box" aria-hidden="true"></span> There is a buffer and a plan for cutting a stop.</li>
+<li><span class="box" aria-hidden="true"></span> A second person has walked the route and timed it.</li>
+<li><span class="box" aria-hidden="true"></span> The teacher has the written outline in advance.</li>
+</ul>
+<p>Next: <a href="#collection-notes">Collection Notes</a>.</p>
+<hr />
+<h2 id="collection-notes">Collection Notes</h2>
+<p>Collection notes are the memory of your museum. A label can be rewritten in an afternoon. A lost accession number or a missing donor name can take years to recover. AI can help you organize notes, but it must never be the place where a fact is invented or a private detail leaks.</p>
+<p>This guide is about using AI to tidy, format, and summarize notes you already have. It is not about letting AI guess at provenance.</p>
+<h3 id="what-collection-notes-are-for">What collection notes are for</h3>
+<p>Good notes answer three questions for the next person:</p>
+<ol>
+<li><strong>What is it?</strong> A clear name and description.</li>
+<li><strong>Where did it come from?</strong> Who owned it, how it came to you, and what rights came with it.</li>
+<li><strong>What condition is it in?</strong> Enough detail to notice change over time.</li>
+</ol>
+<p>Everything else is a bonus. If your records are a shoebox of index cards, that is normal. The goal is not a perfect database. The goal is notes that another volunteer can understand five years from now.</p>
+<h3 id="the-fields-that-matter">The fields that matter</h3>
+<p>You do not need expensive software. A spreadsheet with these columns is enough to start:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What to write</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Accession number</td>
+<td>Your permanent ID</td>
+<td>1987.14.2</td>
+</tr>
+<tr>
+<td>Object name</td>
+<td>Plain, specific name</td>
+<td>Wooden butter churn</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>Size, material, color, marks</td>
+<td>Wooden barrel, iron crank, 18 inches tall, faint pencil mark on base</td>
+</tr>
+<tr>
+<td>Date</td>
+<td>When made or used, with "about" if unsure</td>
+<td>About 1890</td>
+</tr>
+<tr>
+<td>Place</td>
+<td>Where it was made or used</td>
+<td>Millville, Indiana</td>
+</tr>
+<tr>
+<td>Source</td>
+<td>Donor or transfer, with date</td>
+<td>Gift of the Miller family, 1987</td>
+</tr>
+<tr>
+<td>Provenance</td>
+<td>Ownership history you can document</td>
+<td>Used by the Miller family farm until 1948</td>
+</tr>
+<tr>
+<td>Rights</td>
+<td>Copyright, restrictions, permissions</td>
+<td>Deed of gift on file; photo rights unclear</td>
+</tr>
+<tr>
+<td>Condition</td>
+<td>Stable, fair, poor, plus notes</td>
+<td>Fair; handle worn, small crack in base</td>
+</tr>
+<tr>
+<td>Location</td>
+<td>Where it is stored or displayed</td>
+<td>Gallery B, case 3</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>Anything else</td>
+<td>Loaned for the 1998 centennial display</td>
+</tr>
+</tbody>
+</table>
+<p>If your existing system uses different names, keep them. Consistency matters more than the labels on the columns.</p>
+<h3 id="provenance-say-what-you-know-and-how-you-know-it">Provenance: say what you know, and how you know it</h3>
+<p>Provenance is the ownership history of an object. It is also the place where well-meaning volunteers and AI tools get into the most trouble. Follow three rules:</p>
+<ol>
+<li><strong>Separate fact from memory.</strong> "The donor said her grandmother used it" is different from "the 1900 census lists the family on that farm."</li>
+<li><strong>Name the source.</strong> Write "per donor letter, 1987" or "per accession record" next to a claim.</li>
+<li><strong>Leave blanks rather than guesses.</strong> An empty field is honest. A made-up owner is not.</li>
+</ol>
+<p>Useful phrasings:</p>
+<ul>
+<li>"According to the donor, ..."</li>
+<li>"The accession record states, but we have not confirmed, ..."</li>
+<li>"Ownership before 1948 is unknown."</li>
+<li>"Attribution based on style; maker not documented."</li>
+</ul>
+<p>Never let AI fill a gap with a plausible name. A confident invented provenance can create legal and ethical problems, especially for objects with cultural or family significance.</p>
+<h3 id="condition-notes">Condition notes</h3>
+<p>Condition notes help you notice change. They do not need to be technical. Describe what you see, where you see it, and how big it is.</p>
+<p>A simple structure:</p>
+<ul>
+<li><strong>Overall:</strong> stable, fair, poor.</li>
+<li><strong>Specific issues:</strong> crack, stain, rust, fading, loose hinge, insect damage.</li>
+<li><strong>Location of issue:</strong> "lower left corner," "inside lid," "along the spine."</li>
+<li><strong>Size:</strong> "about an inch," "hairline," "across half the width."</li>
+<li><strong>Action:</strong> monitor, stabilize, consult a conservator, do not handle.</li>
+</ul>
+<p>When in doubt, do not clean or repair. Many well-meaning repairs cause permanent damage. Ask a conservator before you touch anything unstable.</p>
+<h3 id="four-ai-prompts-that-are-safe-to-use">Four AI prompts that are safe to use</h3>
+<p>These prompts work on text you have already written. Replace names and private details with roles before pasting.</p>
+<h4 id="format-messy-notes-into-a-record">Format messy notes into a record</h4>
+<pre><code class="language-text">Turn these notes into a clean collection record using the fields below. Do not add any fact that is not in my notes. If a field is missing, write &quot;unknown&quot; in that field.
+Fields: object name, description, date, place, source, provenance, rights, condition, location.
+Notes: [paste your notes with private names replaced]
+</code></pre>
+<h4 id="write-a-short-catalog-description">Write a short catalog description</h4>
+<pre><code class="language-text">Using only the facts below, write a 40-word catalog description for our internal records. Plain English, no marketing language. Do not add dates, names, or claims.
+Facts: [paste verified facts]
+</code></pre>
+<h4 id="summarize-condition-without-diagnosing">Summarize condition without diagnosing</h4>
+<pre><code class="language-text">Turn these condition observations into a short condition note. Do not suggest treatments. Do not guess at causes. Group the observations by location and note anything that sounds urgent.
+Observations: [paste observations]
+</code></pre>
+<h4 id="create-a-checklist-for-a-new-donation">Create a checklist for a new donation</h4>
+<pre><code class="language-text">Make a one-page intake checklist for a small historical society accepting a donated object. Include: contact information, deed of gift, object description, photos, condition, storage, rights, and a follow-up date. Plain English, printable, one page. Do not include legal advice.
+</code></pre>
+<h3 id="a-filled-in-example">A filled-in example</h3>
+<blockquote>
+<p><strong>Accession:</strong> 1987.14.2
+<strong>Object:</strong> Wooden butter churn
+<strong>Description:</strong> Wooden barrel churn with iron crank; about 18 inches tall; brass band near the top; faint pencil mark "M" on the base.
+<strong>Date:</strong> About 1890
+<strong>Place:</strong> Millville, Indiana
+<strong>Source:</strong> Gift of the Miller family, 1987
+<strong>Provenance:</strong> According to the donor letter, used on the Miller family farm until about 1948. Ownership before the Miller family is unknown.
+<strong>Rights:</strong> Deed of gift on file. Photo rights not confirmed.
+<strong>Condition:</strong> Fair. Handle worn smooth; small crack in base; no active pest damage observed.
+<strong>Location:</strong> Gallery B, case 3.
+<strong>Notes:</strong> Displayed for the 1998 centennial; condition checked again in 2024.</p>
+</blockquote>
+<p>Notice what is missing: the maker, the original owner, and the exact date. They are marked as unknown or approximate. That is a record you can trust.</p>
+<h3 id="privacy-and-sensitive-records">Privacy and sensitive records</h3>
+<p>Some collection records contain information that should never go into a public chatbot:</p>
+<ul>
+<li>Donor addresses, phone numbers, and financial details.</li>
+<li>Names of living people in sensitive contexts.</li>
+<li>Repatriation discussions and culturally sensitive object details.</li>
+<li>Appraisal and insurance values.</li>
+<li>Unpublished ownership disputes.</li>
+</ul>
+<p>Before pasting, replace names with roles and remove contact details. If the record is too sensitive to anonymize, do not use AI on it at all. Write the note yourself.</p>
+<h3 id="where-ai-genuinely-saves-time">Where AI genuinely saves time</h3>
+<ul>
+<li>Reformatting handwritten notes into a consistent template.</li>
+<li>Turning a long donor letter into a short factual summary.</li>
+<li>Creating a checklist for a new donation or a yearly inventory.</li>
+<li>Drafting a condition note from your observations.</li>
+<li>Making a plain-language description for a label or social post.</li>
+</ul>
+<h3 id="where-ai-should-not-be-used">Where AI should not be used</h3>
+<ul>
+<li>Assigning a maker, date, or culture to an object.</li>
+<li>Filling in missing provenance.</li>
+<li>Deciding whether an object should be accepted or deaccessioned.</li>
+<li>Appraising value.</li>
+<li>Making rights decisions.</li>
+<li>Writing anything that will be treated as a legal record without human review.</li>
+</ul>
+<h3 id="collection-note-review-checklist">Collection note review checklist</h3>
+<ul>
+<li><span class="box" aria-hidden="true"></span> Every field is either filled with a verified fact or marked unknown.</li>
+<li><span class="box" aria-hidden="true"></span> The source of each provenance claim is named.</li>
+<li><span class="box" aria-hidden="true"></span> No names or private details were pasted into an AI tool.</li>
+<li><span class="box" aria-hidden="true"></span> Condition notes describe observations, not treatments.</li>
+<li><span class="box" aria-hidden="true"></span> Rights and restrictions are recorded.</li>
+<li><span class="box" aria-hidden="true"></span> Dates use "about" when uncertain.</li>
+<li><span class="box" aria-hidden="true"></span> A second person has compared the note to the deed of gift and accession file.</li>
+<li><span class="box" aria-hidden="true"></span> The record is stored in your permanent system, not only in a chat window.</li>
+</ul>
+<p>Next: <a href="#grant-checklists">Grant Checklists</a>.</p>
+<hr />
+<h2 id="grant-checklists">Grant Checklists</h2>
+<p>Grant applications reward clear thinking, not fancy language. A program officer reads dozens of proposals. The ones that stand out answer the questions directly, use the funder's own words, and make the project easy to picture. AI can help you get a clean first draft. It cannot decide what your project is or promise outcomes you cannot deliver.</p>
+<p>This guide walks through the parts of a small grant application and gives you copyable prompts and a checklist.</p>
+<h3 id="read-the-guidelines-before-you-write-anything">Read the guidelines before you write anything</h3>
+<p>This is the most important step, and the one people skip. Before you open a chatbot, do four things:</p>
+<ol>
+<li><strong>Download the guidelines and the scoring rubric.</strong> Read every word, including the fine print.</li>
+<li><strong>Highlight the exact questions.</strong> Note word limits, page limits, and required attachments.</li>
+<li><strong>Write down the funder's priorities in their own language.</strong> If they say "rural communities" and "youth engagement," use those phrases where they fit honestly.</li>
+<li><strong>Check eligibility, deadlines, and match requirements.</strong> A brilliant application that arrives late or does not qualify is wasted.</li>
+</ol>
+<p>Put the guidelines next to your notes while you draft. Feed the AI the actual questions, not your memory of them.</p>
+<h3 id="the-anatomy-of-a-small-grant-application">The anatomy of a small grant application</h3>
+<p>Most small museum grants ask for some version of these pieces:</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Job</th>
+<th>Typical length</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Need statement</td>
+<td>What problem exists, for whom, and why now</td>
+<td>1 paragraph to 1 page</td>
+</tr>
+<tr>
+<td>Project description</td>
+<td>What you will do, when, and with whom</td>
+<td>1 to 2 pages</td>
+</tr>
+<tr>
+<td>Outcomes and evaluation</td>
+<td>What changes, and how you will know</td>
+<td>2 to 4 paragraphs</td>
+</tr>
+<tr>
+<td>Budget</td>
+<td>What it costs and how the numbers add up</td>
+<td>Table plus narrative</td>
+</tr>
+<tr>
+<td>Sustainability</td>
+<td>What happens after the grant</td>
+<td>1 paragraph</td>
+</tr>
+<tr>
+<td>Organizational capacity</td>
+<td>Why your group can do this</td>
+<td>1 paragraph</td>
+</tr>
+</tbody>
+</table>
+<p>Answer in the order the funder asks. Do not invent extra sections.</p>
+<h3 id="the-need-statement">The need statement</h3>
+<p>A need statement is not a sad story. It is evidence that a real problem exists and that your project addresses it. Use numbers you can source: visitor counts, school participation, survey results, condition assessments, or local statistics. Then connect the numbers to people.</p>
+<p>Weak: "Our museum needs money for new cases."</p>
+<p>Stronger: "Our 1928 schoolhouse holds more than 2,000 local photographs, but 40 percent are stored in acidic envelopes in a room with no climate control. In 2025, volunteers could answer only about half of the research requests we received because records were too fragile to handle."</p>
+<p>The second version names the collection, the risk, the number, and the consequence. It still needs a source for the 40 percent and the half-of-requests claim. Add those in your notes.</p>
+<p>Prompt:</p>
+<pre><code class="language-text">Help me draft a one-paragraph need statement for a small historical society grant.
+Funder priorities: [paste the exact language]
+Verified facts: [list numbers, dates, and sources]
+Project: [one sentence]
+Rules: Use only these facts. Do not invent statistics. Write in plain English with the active voice. End with why the need is urgent now.
+</code></pre>
+<h3 id="the-project-description">The project description</h3>
+<p>Describe the work so a reader can picture Tuesday. Who does what? In what order? What does success look like? Include a simple timeline.</p>
+<p>A useful structure:</p>
+<ul>
+<li><strong>Goal:</strong> one sentence.</li>
+<li><strong>Activities:</strong> three to five concrete steps.</li>
+<li><strong>People:</strong> who leads, who helps, who benefits.</li>
+<li><strong>Timeline:</strong> months, not vague phases.</li>
+<li><strong>Deliverables:</strong> a finding aid, a new exhibit, six school tours, a digitized collection.</li>
+</ul>
+<p>Avoid vague verbs: "enhance," "leverage," "utilize," "build capacity." Use plain ones: "catalog," "scan," "train," "host," "print."</p>
+<h3 id="outcomes-and-evaluation">Outcomes and evaluation</h3>
+<p>Funders want to know what changed because of their money. "We will purchase shelving" is an activity. "Fragile records will be stored safely and staff will be able to answer research requests without handling originals" is an outcome.</p>
+<p>For each outcome, name:</p>
+<ul>
+<li><strong>Indicator:</strong> how you will measure it.</li>
+<li><strong>Target:</strong> the number you expect.</li>
+<li><strong>Method:</strong> how you will collect the data.</li>
+<li><strong>Timeline:</strong> when you will check.</li>
+</ul>
+<p>Example:</p>
+<table>
+<thead>
+<tr>
+<th>Outcome</th>
+<th>Indicator</th>
+<th>Target</th>
+<th>Method</th>
+<th>When</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Records are safer to use</td>
+<td>Items rehoused in archival folders</td>
+<td>2,000</td>
+<td>Inventory count</td>
+<td>Month 6</td>
+</tr>
+<tr>
+<td>Research access improves</td>
+<td>Requests answered from digital copies</td>
+<td>75%</td>
+<td>Request log</td>
+<td>Month 12</td>
+</tr>
+<tr>
+<td>Volunteers are trained</td>
+<td>Volunteers completing handling workshop</td>
+<td>8</td>
+<td>Sign-in sheets</td>
+<td>Month 3</td>
+</tr>
+</tbody>
+</table>
+<p>Small museums often skip evaluation because it feels like extra work. Keep it simple and honest. A request log and a sign-in sheet are enough for many small grants.</p>
+<h3 id="the-budget">The budget</h3>
+<p>A budget is a math problem with a story. Every line should connect to an activity. Every number should add up.</p>
+<ul>
+<li><strong>Personnel:</strong> hours times rate. If volunteers are unpaid, say so and value their time separately if the funder asks.</li>
+<li><strong>Supplies:</strong> archival boxes, folders, labels, gloves, software.</li>
+<li><strong>Services:</strong> scanning, conservation, design, printing.</li>
+<li><strong>Travel:</strong> mileage at the current rate, if allowed.</li>
+<li><strong>Indirect costs:</strong> only if the funder allows them.</li>
+</ul>
+<p>Check whether the funder requires a match, and whether in-kind donations count. Keep receipts and time logs. Do not pad. Program officers notice round numbers that do not match the project.</p>
+<p>Prompt:</p>
+<pre><code class="language-text">Build a simple grant budget table from these verified costs and activities.
+Columns: category, item, quantity, unit cost, total, project activity.
+Rules: Do the math correctly. Do not add items I did not list. Flag any category that usually requires a quote or a match. Then write a 120-word budget narrative that explains how the numbers support the project.
+Costs: [paste list]
+</code></pre>
+<p>Always check the arithmetic yourself, or with a spreadsheet. AI is usually good at multiplication but not always, and a budget error undermines trust.</p>
+<h3 id="sustainability">Sustainability</h3>
+<p>Answer the question funders actually ask: what happens when the grant ends? You do not need an endowment. You need a believable plan.</p>
+<ul>
+<li>Will the new shelving last for decades?</li>
+<li>Will trained volunteers keep the process going?</li>
+<li>Will the digitized files become part of your regular backup?</li>
+<li>Will the school tour become an annual offering?</li>
+</ul>
+<p>Be honest about what depends on future funding. "We will seek a second year of support for scanning" is more credible than "the project will be self-sustaining" with no explanation.</p>
+<h3 id="a-grant-checklist-you-can-copy">A grant checklist you can copy</h3>
+<ul>
+<li><span class="box" aria-hidden="true"></span> I have read the full guidelines and scoring rubric.</li>
+<li><span class="box" aria-hidden="true"></span> I have the exact questions and word limits in front of me.</li>
+<li><span class="box" aria-hidden="true"></span> The project fits the funder's stated priorities.</li>
+<li><span class="box" aria-hidden="true"></span> Our organization is eligible, and the deadline is on the calendar.</li>
+<li><span class="box" aria-hidden="true"></span> The need statement uses sourced numbers.</li>
+<li><span class="box" aria-hidden="true"></span> The project description names who, what, when, and where.</li>
+<li><span class="box" aria-hidden="true"></span> Every outcome has an indicator, target, method, and timeline.</li>
+<li><span class="box" aria-hidden="true"></span> The budget math is checked in a spreadsheet.</li>
+<li><span class="box" aria-hidden="true"></span> Every budget line connects to an activity.</li>
+<li><span class="box" aria-hidden="true"></span> Match and indirect-cost rules are followed.</li>
+<li><span class="box" aria-hidden="true"></span> Required attachments are ready: letter of support, proof of nonprofit status, board list.</li>
+<li><span class="box" aria-hidden="true"></span> No names, private data, or unpublished sensitive details went into an AI tool.</li>
+<li><span class="box" aria-hidden="true"></span> A second person read the application aloud for clarity.</li>
+<li><span class="box" aria-hidden="true"></span> A board member or authorized signer has approved the final version.</li>
+<li><span class="box" aria-hidden="true"></span> I submitted before the deadline and saved a copy.</li>
+</ul>
+<h3 id="common-mistakes">Common mistakes</h3>
+<ul>
+<li><strong>Answering a different question.</strong> Use the funder's exact prompt as your heading.</li>
+<li><strong>Burying the point.</strong> Put the need, the ask, and the outcome near the top of each section.</li>
+<li><strong>Overpromising.</strong> A modest, specific promise beats a grand, vague one.</li>
+<li><strong>Ignoring the rubric.</strong> If the rubric rewards partnerships, describe your partners.</li>
+<li><strong>Inconsistent numbers.</strong> The budget, the narrative, and the timeline must match.</li>
+<li><strong>No evidence.</strong> "Everyone knows" is not evidence. Cite your records.</li>
+<li><strong>Last-minute attachments.</strong> Collect letters and documents early.</li>
+<li><strong>AI-sounding prose.</strong> Cut buzzwords. Read it aloud. If it does not sound like a person from your town, rewrite it.</li>
+</ul>
+<h3 id="a-note-on-ai-and-funder-rules">A note on AI and funder rules</h3>
+<p>Some funders require disclosure of AI assistance, and some do not. Follow the guidelines and answer honestly if asked. Never let AI write a certification, a legal representation, or a statement about your organization's finances without human review. Those are your words and your responsibility.</p>
+<h3 id="where-to-find-official-guidance">Where to find official guidance</h3>
+<ul>
+<li>Institute of Museum and Library Services: https://www.imls.gov/</li>
+<li>National Endowment for the Humanities grants: https://www.neh.gov/grants</li>
+<li>American Association for State and Local History: https://aaslh.org/</li>
+<li>National Council on Public History: https://ncph.org/</li>
+</ul>
+<p>Read the current guidelines on the funder's own site. Deadlines and rules change, and this handbook is not a substitute for them.</p>
+<p>Next: <a href="#newsletters">Newsletters</a>.</p>
+<hr />
+<h2 id="newsletters">Newsletters</h2>
+<p>A small historical society newsletter has one job: help members feel connected to the place and to each other. It does not need to be long or glossy. It needs to be accurate, scannable, and warm. AI can help you get from a blank page to a first draft in ten minutes. You still choose the stories.</p>
+<h3 id="one-lead-three-shorts">One lead, three shorts</h3>
+<p>The most common newsletter mistake is trying to cover everything. A better pattern is one lead story and three short items.</p>
+<ul>
+<li><strong>Lead story (150 to 250 words):</strong> the most important or most human news. A new exhibit, a rescued collection, a volunteer's fifty years of service.</li>
+<li><strong>Short item 1 (50 to 80 words):</strong> an upcoming event with date, time, place, and cost.</li>
+<li><strong>Short item 2 (50 to 80 words):</strong> a thank-you, a call for volunteers, or a new acquisition.</li>
+<li><strong>Short item 3 (50 to 80 words):</strong> a small history note or "did you know" tied to the season.</li>
+</ul>
+<p>Then add a short calendar and a clear way to contact you. That is a newsletter. It respects the reader's time, and it is far easier to produce than a twelve-page issue nobody finishes.</p>
+<h3 id="a-simple-structure">A simple structure</h3>
+<ol>
+<li><strong>Header:</strong> organization name, issue date, and a one-line tagline.</li>
+<li><strong>Lead story:</strong> headline, short paragraph, one photo with alt text.</li>
+<li><strong>Three shorts:</strong> each with a bold label and a few lines.</li>
+<li><strong>Calendar:</strong> upcoming dates in a list, not a paragraph.</li>
+<li><strong>Ask or thank-you:</strong> one clear request or one specific thank-you.</li>
+<li><strong>Footer:</strong> address, contact email, membership renewal note, and how to unsubscribe.</li>
+</ol>
+<p>Keep the same structure every issue. Readers learn where to find things, and you spend less time designing.</p>
+<h3 id="plain-english-for-newsletters">Plain English for newsletters</h3>
+<p>Members are busy. Write like you are telling a neighbor across the fence.</p>
+<ul>
+<li>Put the most important news in the first sentence.</li>
+<li>Use short paragraphs of two to four sentences.</li>
+<li>Prefer concrete details: "Saturday, March 14, at 10 a.m. in the carriage house," not "this spring."</li>
+<li>Avoid jargon and acronyms unless you define them.</li>
+<li>Use one exclamation point per issue, at most.</li>
+<li>Read it aloud before you send it.</li>
+</ul>
+<h3 id="accessibility-for-email-and-print">Accessibility for email and print</h3>
+<ul>
+<li><strong>Headings:</strong> use real headings so screen readers can navigate.</li>
+<li><strong>Alt text:</strong> describe every meaningful photo. Decorative images get empty alt text.</li>
+<li><strong>Contrast:</strong> dark text on a light background.</li>
+<li><strong>Font size:</strong> at least 14 point in print and 16 pixels in email.</li>
+<li><strong>Links:</strong> write "Read the full story" not "click here." Screen reader users often browse a list of links out of context.</li>
+<li><strong>Color:</strong> do not use color alone to convey meaning, such as "items in red are canceled."</li>
+<li><strong>Attachments:</strong> put the key information in the email body too. Some readers cannot open attachments.</li>
+<li><strong>Plain-text version:</strong> keep one ready for members who prefer it.</li>
+</ul>
+<h3 id="three-prompts-you-can-use_1">Three prompts you can use</h3>
+<h4 id="turn-notes-into-a-lead-story">Turn notes into a lead story</h4>
+<pre><code class="language-text">Write a 200-word lead story for a small historical society newsletter.
+Audience: members and local residents.
+Verified facts: [paste facts]
+Tone: warm, plain English, no hype.
+Rules: Use only these facts. Do not invent quotes, names, or dates. Start with the most important news. Add a short headline. End with one clear next step for readers.
+</code></pre>
+<h4 id="draft-a-short-event-item">Draft a short event item</h4>
+<pre><code class="language-text">Write a 60-word newsletter item for this event.
+Event: [name]
+Date and time: [date, time]
+Place: [place]
+What happens: [one or two sentences]
+Cost and registration: [details]
+Rules: Put the date, time, and place in the first sentence. Use plain English. Do not add details I did not give you.
+</code></pre>
+<h4 id="review-an-issue-before-sending">Review an issue before sending</h4>
+<pre><code class="language-text">Review this newsletter draft for clarity and accessibility. Do not rewrite it yet.
+Tell me:
+1. Whether the most important news is in the first sentence.
+2. Any paragraph longer than four sentences.
+3. Any jargon or acronyms that need explaining.
+4. Any missing date, time, place, or contact information.
+5. A checklist for alt text, headings, and link text.
+Draft: [paste draft]
+</code></pre>
+<h3 id="a-sample-issue-skeleton">A sample issue skeleton</h3>
+<blockquote>
+<p><strong>Millville Historical Society Newsletter — March 2026</strong></p>
+<p><strong>A schoolhouse desk comes home</strong>
+After forty years in a private home, the oak desk from the 1908 schoolhouse is back. The donor, whose mother taught all eight grades in that room, contacted us last fall. Volunteers cleaned and documented the desk in February, and it is now on display in Gallery B. Stop by during Saturday hours to see the inkwell and the initials carved underneath. The full story is in the spring issue of our print newsletter.</p>
+<p><strong>Spring work day, March 21</strong>
+Join us Saturday, March 21, from 9 a.m. to noon at the carriage house. We will rehouse photographs, label boxes, and tidy the research room. Coffee and gloves provided. No experience needed. Call or email to let us know you are coming.</p>
+<p><strong>Thank you, Ruth</strong>
+Ruth Alvarez has volunteered at the front desk for eighteen years. This month she is stepping back. We are grateful for every visitor she welcomed and every question she answered. A card will be available at the desk through April.</p>
+<p><strong>Did you know?</strong>
+The town square once had three hardware stores. The last one closed in 1978. A photograph in our collection shows all three storefronts on the same block.</p>
+<p><strong>Coming up:</strong> March 21 work day · April 4 board meeting · April 18 open house · May 2 school tour training</p>
+<p><em>Millville Historical Society · 123 Main Street · mail@millvillehistory.org · To unsubscribe, reply with "unsubscribe."</em></p>
+</blockquote>
+<p>Notice the example contact details. Replace them with your real ones before sending. Use a contact address you are authorized to publish.</p>
+<h3 id="keep-a-story-file">Keep a story file</h3>
+<p>Great newsletters start with a story file, not a blank page. Keep a shared note where volunteers drop ideas: a funny object, a good visitor question, a donor memory, a photo worth scanning. When newsletter week arrives, you already have material. AI can help you sort the list:</p>
+<pre><code class="language-text">Here is our story list for the quarter. Group these into one lead story, three shorts, and a calendar. For each item, say what facts are missing before it can be written.
+Stories: [paste list]
+</code></pre>
+<h3 id="newsletter-review-checklist">Newsletter review checklist</h3>
+<ul>
+<li><span class="box" aria-hidden="true"></span> One clear lead story and no more than three shorts.</li>
+<li><span class="box" aria-hidden="true"></span> Every date, time, and place is correct and easy to find.</li>
+<li><span class="box" aria-hidden="true"></span> Names are spelled correctly and checked against your records.</li>
+<li><span class="box" aria-hidden="true"></span> No invented quotes or facts.</li>
+<li><span class="box" aria-hidden="true"></span> Paragraphs are short and the active voice is used.</li>
+<li><span class="box" aria-hidden="true"></span> Headings are real headings.</li>
+<li><span class="box" aria-hidden="true"></span> Photos have alt text.</li>
+<li><span class="box" aria-hidden="true"></span> Link text describes the destination.</li>
+<li><span class="box" aria-hidden="true"></span> Contact information and unsubscribe instructions are included.</li>
+<li><span class="box" aria-hidden="true"></span> A second person has read it aloud.</li>
+<li><span class="box" aria-hidden="true"></span> A plain-text version is ready if your members need one.</li>
+</ul>
+<p>Next: <a href="#accuracy-review-drills">Accuracy-Review Drills</a>.</p>
+<hr />
+<h2 id="accuracy-review-drills">Accuracy-Review Drills</h2>
+<p>Knowing that AI can be wrong is not the same as being able to catch it. Catching it takes practice. This guide gives you six short drills you can do alone or with a volunteer team. Each one starts with a flawed draft, the kind an AI tool might produce, and ends with an answer key.</p>
+<p>Do one drill a week for six weeks, or run all six in a single training session. The goal is not to memorize answers. The goal is to build the reflex of asking, "Where did that come from?"</p>
+<h3 id="the-verification-ladder">The verification ladder</h3>
+<p>When you check a claim, prefer sources higher on this ladder. Move down only when you must, and say so in your notes.</p>
+<ol>
+<li><strong>The object itself.</strong> What you can see, measure, or read on the item.</li>
+<li><strong>Your institutional record.</strong> Deed of gift, accession file, catalog record, board minutes.</li>
+<li><strong>A contemporaneous source.</strong> Newspaper, census, city directory, tax record, photograph with a date.</li>
+<li><strong>A later secondary source.</strong> A published county history or scholarly article, with citations.</li>
+<li><strong>Oral memory.</strong> Useful and human, but label it: "according to a 1998 interview."</li>
+<li><strong>AI output.</strong> Never a source. It is a draft to be checked.</li>
+</ol>
+<p>If a claim appears only at level 5 or 6, do not present it as fact. Either verify it or word it carefully.</p>
+<h3 id="red-flag-phrases">Red-flag phrases</h3>
+<p>Train yourself to slow down when you see these:</p>
+<ul>
+<li>"It is widely believed that ..."</li>
+<li>"Historians agree that ..."</li>
+<li>"The first [thing] in the county ..."</li>
+<li>"Exactly [number] ..."</li>
+<li>"Donated by the [name] family ..."</li>
+<li>"Worth [amount] ..."</li>
+<li>"Rare" or "one of a kind."</li>
+<li>"According to [book], page [number] ..."</li>
+<li>"This proves that ..."</li>
+</ul>
+<p>Some of these can be true. The point is that each one needs a source before it goes public.</p>
+<h3 id="drill-1-the-invented-donor">Drill 1: The invented donor</h3>
+<p><strong>The draft:</strong></p>
+<blockquote>
+<p>This hand-stitched quilt was donated by the Whitfield family in 1892. It was made by Sarah Whitfield for her daughter's wedding and passed down through four generations before coming to the museum.</p>
+</blockquote>
+<p><strong>What the record says:</strong> The quilt was acquired in 1975 from an estate sale. The donor is unknown. The maker is unknown. Style suggests a late-19th-century date, but this is an attribution, not a documented fact.</p>
+<p><strong>Your task:</strong> Rewrite the draft so it is accurate.</p>
+<p><strong>Answer key:</strong> The draft invents a donor, a date, a maker, a reason for making, and a chain of ownership. Every one of those is a separate unsupported claim. A corrected version:</p>
+<blockquote>
+<p>Hand-stitched quilt, probably late 1800s. The maker and original owner are unknown. The museum acquired the quilt in 1975 from an estate sale. The pattern and stitching suggest it was made in the late 19th century, but this is an attribution based on style, not a documented record.</p>
+</blockquote>
+<p><strong>Lesson:</strong> A name and a date make a draft feel real. That is exactly why invented specifics are dangerous. If a field is empty in your records, leave it empty in the label or mark it as unknown.</p>
+<h3 id="drill-2-the-confident-date">Drill 2: The confident date</h3>
+<p><strong>The draft:</strong></p>
+<blockquote>
+<p>The schoolhouse was built in 1892 and served the community for fifty years.</p>
+</blockquote>
+<p><strong>What you find:</strong></p>
+<ul>
+<li>The property deed is dated 1889.</li>
+<li>A newspaper item from March 1890 says the "new school building" opened that month.</li>
+<li>A county history published in 1912 says "about 1890."</li>
+<li>A plaque in the entryway says 1892, but no one knows who ordered it.</li>
+</ul>
+<p><strong>Your task:</strong> Choose the wording and explain your reasoning.</p>
+<p><strong>Answer key:</strong> The best wording is "about 1890" or "opened in 1890," with the deed and newspaper as support. The plaque's 1892 is a later claim with no source and conflicts with two stronger sources. Do not repeat "1892" just because it is carved in stone. If you keep the plaque, add a note in your records explaining the discrepancy.</p>
+<blockquote>
+<p>The schoolhouse opened about 1890 and served the community for decades. The property deed dates to 1889, and a March 1890 newspaper reported the new building's opening.</p>
+</blockquote>
+<p><strong>Lesson:</strong> A date is not true because it is old, official-looking, or repeated. Compare sources, prefer the contemporaneous ones, and use "about" when the record is not exact. Do not say "fifty years" unless you can show the closing date too.</p>
+<h3 id="drill-3-the-unsupported-first">Drill 3: The unsupported "first"</h3>
+<p><strong>The draft:</strong></p>
+<blockquote>
+<p>This is the first electric washing machine in the county and the only surviving example.</p>
+</blockquote>
+<p><strong>What the record says:</strong> The machine was made by a company in a neighboring city around 1920. The museum has no evidence about whether it was the first in the county. Two similar machines are held by other museums in the state.</p>
+<p><strong>Your task:</strong> Fix the claim without losing the object's interest.</p>
+<p><strong>Answer key:</strong> Cut both superlatives. Replace them with what you can support.</p>
+<blockquote>
+<p>Electric washing machine, about 1920, made by a company in a neighboring city. Machines like this one changed laundry day from an all-day job to a few hours. This example was used on a local farm before it came to the museum.</p>
+</blockquote>
+<p><strong>Lesson:</strong> "First," "only," "oldest," and "rare" are claims that require strong evidence, usually documentary. If you cannot prove it, do not say it. The object is interesting without the trophy.</p>
+<h3 id="drill-4-the-misidentified-object">Drill 4: The misidentified object</h3>
+<p><strong>The draft:</strong></p>
+<blockquote>
+<p>This spinning wheel was used by pioneer women to spin wool into cloth.</p>
+</blockquote>
+<p><strong>What the record says:</strong> The object is a wool winder, used to wind yarn into skeins after spinning. It has no spinning wheel flyer or treadle. A similar winder appears in the museum's 1970s catalog with a correct identification.</p>
+<p><strong>Your task:</strong> Identify the error and write a corrected label.</p>
+<p><strong>Answer key:</strong> The draft confuses a winder with a spinning wheel and overstates what the tool does. Spinning makes yarn; winding organizes it. A corrected label:</p>
+<blockquote>
+<p>Wool winder, about 1870. After wool was spun into yarn, a winder like this one turned it into neat skeins for storage and sale. Look for the wooden arms that held the yarn.</p>
+</blockquote>
+<p><strong>Lesson:</strong> AI identifies objects from patterns in text and images, not from your actual collection. A plausible name can still be wrong. Check the catalog, compare with similar objects, and ask someone who knows the collection.</p>
+<h3 id="drill-5-the-accessibility-miss">Drill 5: The accessibility miss</h3>
+<p><strong>The draft label:</strong></p>
+<blockquote>
+<p>This artifact exemplifies the material culture of regional agricultural industrialization and demonstrates the transition from subsistence to market-oriented production.</p>
+</blockquote>
+<p><strong>Your task:</strong> List at least five problems and rewrite the label for a general visitor.</p>
+<p><strong>Answer key:</strong> Problems include:</p>
+<ol>
+<li>Jargon: "artifact," "material culture," "subsistence," "market-oriented production."</li>
+<li>Length and density: one long, abstract sentence.</li>
+<li>No concrete object, person, place, or date.</li>
+<li>Passive, institutional tone.</li>
+<li>Nothing a visitor can see or picture.</li>
+<li>Does not say why it mattered to real people.</li>
+</ol>
+<p>A rewrite:</p>
+<blockquote>
+<p><strong>Grain cradle, about 1880</strong>
+A farmer used this tool to cut and gather wheat in one motion. Before machines, harvest took weeks and depended on neighbors working together. Look for the long wooden fingers that caught the stalks.</p>
+</blockquote>
+<p><strong>Lesson:</strong> Accessibility and accuracy are connected. A vague label is often hiding missing facts. Concrete details make the text clearer for everyone.</p>
+<h3 id="drill-6-the-ghost-citation">Drill 6: The ghost citation</h3>
+<p><strong>The draft:</strong></p>
+<blockquote>
+<p>According to <em>A History of Millville</em>, page 214, the mill employed 120 workers at its peak in 1905.</p>
+</blockquote>
+<p><strong>What you find:</strong> The book exists, but page 214 is a photograph caption. The book does not give a worker count. A state factory inspector's report from 1904 lists 64 employees.</p>
+<p><strong>Your task:</strong> What do you publish?</p>
+<p><strong>Answer key:</strong> Do not publish the 120 figure or the page citation. They are unsupported. Use the inspector's report, with its date and its limitation.</p>
+<blockquote>
+<p>A 1904 state factory inspection recorded 64 workers at the mill. The mill was one of the town's largest employers in the early 1900s.</p>
+</blockquote>
+<p><strong>Lesson:</strong> AI can generate a citation that looks precise and is wrong. Never publish a citation you have not opened and read. A page number is not proof. The source itself is proof.</p>
+<h3 id="a-ten-minute-review-routine">A ten-minute review routine</h3>
+<p>Use this before any public text is approved:</p>
+<ol>
+<li><strong>Read it aloud.</strong> Mark every sentence that sounds like a brochure instead of a person.</li>
+<li><strong>Highlight every proper noun and number.</strong> Check each one against a record.</li>
+<li><strong>Ask of each claim:</strong> "How do I know this?" If the answer is "the AI said so," cut it or verify it.</li>
+<li><strong>Look for superlatives and absolutes.</strong> Prove them or remove them.</li>
+<li><strong>Check one image's alt text.</strong> Does it describe what is actually visible?</li>
+<li><strong>Check the reading level.</strong> Ask the AI for an estimate, then use your judgment.</li>
+<li><strong>Ask the skeptic's question:</strong> "What would a board member who doubts this ask me?" Answer it in your notes.</li>
+<li><strong>Record the approval.</strong> Write down who checked it and when.</li>
+</ol>
+<h3 id="a-sign-off-log">A sign-off log</h3>
+<p>Keep a simple log for public text. A spreadsheet or a notebook is fine.</p>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Item</th>
+<th>Drafted by</th>
+<th>Checked against</th>
+<th>Reviewer</th>
+<th>Decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-03-02</td>
+<td>Quilt label</td>
+<td>Volunteer A, with AI</td>
+<td>Accession file 1975.22</td>
+<td>Curator B</td>
+<td>Approved with changes</td>
+</tr>
+<tr>
+<td>2026-03-04</td>
+<td>School tour outline</td>
+<td>Volunteer C, with AI</td>
+<td>Deed, 1890 newspaper</td>
+<td>Director D</td>
+<td>Approved</td>
+</tr>
+<tr>
+<td>2026-03-09</td>
+<td>Grant need statement</td>
+<td>Director D, with AI</td>
+<td>Visitor log, condition survey</td>
+<td>Board chair</td>
+<td>Approved</td>
+</tr>
+</tbody>
+</table>
+<p>The log does two things. It makes verification a habit, and it gives your organization a record if a question ever comes up.</p>
+<h3 id="practice-makes-the-habit">Practice makes the habit</h3>
+<p>You will not catch everything the first time. Nobody does. The point of the drills is to make the check faster and more automatic. After a few weeks, you will notice the invented name before you finish reading the sentence. That reflex is the real skill, and it is yours to keep.</p>
+<p>Next: <a href="#templates-and-printables">Templates and Printables</a>.</p>
+<hr />
+<h2 id="templates-and-printables">Templates and Printables</h2>
+<p>The handbook includes a small static website with printable label and tour-card templates. Everything runs in your browser with no account, no install, and no internet connection after you download the files. You can type directly on the page, print, and reuse the templates all season.</p>
+<h3 id="what-is-in-the-site">What is in the site</h3>
+<ul>
+<li><a href="index.html">Home page</a> — an overview and links to every guide.</li>
+<li><a href="labels.html">Printable exhibit labels</a> — three label sizes with example text you can edit.</li>
+<li><a href="tour-cards.html">Printable tour cards</a> — six five-part stop cards with cut lines.</li>
+<li><a href="../site/styles.css">Stylesheet</a> — shared screen and print styles.</li>
+</ul>
+<p>Open any page by double-clicking the file, or serve the folder locally (see the <a href="../README.md">README</a>) and visit the address in your browser.</p>
+<h3 id="how-to-edit-a-printable-page">How to edit a printable page</h3>
+<p>The example text on the label and tour-card pages is editable. Click or tap any text and type your own. Changes stay in the page until you reload it. When the page looks right, print it or save it as a PDF.</p>
+<p>If you reload by accident, your edits are gone. Type your final text in a separate document first, or save a PDF before closing the tab.</p>
+<p>To save a copy with your text, use your browser's print dialog and choose "Save as PDF." That PDF is your finished file. Name it clearly, for example <code>labels-gallery-b-2026.pdf</code>, and keep it with the exhibit project records.</p>
+<h3 id="printing-the-labels">Printing the labels</h3>
+<p>The label page offers three common sizes:</p>
+<table>
+<thead>
+<tr>
+<th>Template</th>
+<th>Approximate size</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Large object label</td>
+<td>5 by 7 inches</td>
+<td>Main exhibit objects, low-vision readers</td>
+</tr>
+<tr>
+<td>Standard object label</td>
+<td>4 by 6 inches</td>
+<td>Most cases and wall labels</td>
+</tr>
+<tr>
+<td>Small object label</td>
+<td>3 by 5 inches</td>
+<td>Tight cases, secondary objects</td>
+</tr>
+</tbody>
+</table>
+<p>Print on white or off-white card stock. Use a laser printer if you have one; inkjet ink can smudge in humid gallery spaces. Set your print dialog to 100 percent scale, not "fit to page," so the sizes stay accurate.</p>
+<p>If your printer adds a margin, print one test page and measure the result before you print a whole set. Trim with a paper cutter and a metal ruler. A clean edge makes a homemade label look cared for.</p>
+<h3 id="printing-the-tour-cards">Printing the tour cards</h3>
+<p>The tour-card page prints six cards per sheet on letter paper, with light cut lines. Print on card stock, cut along the lines, and punch a corner hole if you want to keep the set on a ring.</p>
+<p>Each card has five parts: stop name, one fact, one story, one open question, and one look-for detail. That structure comes from <a href="#tour-outlines-and-tour-cards">Tour Outlines and Tour Cards</a>. Fill in the facts from your own records, then have a second person read the cards aloud before the tour.</p>
+<h3 id="print-settings-that-work">Print settings that work</h3>
+<ul>
+<li><strong>Paper:</strong> letter or A4, depending on your printer.</li>
+<li><strong>Scale:</strong> 100 percent.</li>
+<li><strong>Margins:</strong> default is fine for cards; use the smallest margin your printer allows for full-bleed labels if you plan to trim.</li>
+<li><strong>Color:</strong> the templates work in black and white. If you print in color, check contrast.</li>
+<li><strong>Background graphics:</strong> turn this on if you want the light guide boxes to print. Turn it off to save ink; the text still prints.</li>
+<li><strong>Duplex:</strong> off. These are single-sided cards and labels.</li>
+</ul>
+<h3 id="making-the-templates-your-own">Making the templates your own</h3>
+<p>The pages are plain HTML and CSS. If you are comfortable editing a text file, open <code>site/styles.css</code> and change the font stack, the border color, or the print sizes. Keep the print rules intact, and test one page before printing a large batch.</p>
+<p>If you are not comfortable editing code, you can still make the templates yours by typing your organization's name and a short credit line into the header of each printable page. That small touch makes a stack of cards feel like it belongs to your museum.</p>
+<h3 id="a-note-on-archival-printing">A note on archival printing</h3>
+<p>These templates are designed for everyday exhibit and tour use, not for permanent archival documents. For labels that will be on display for years, ask a local print shop about UV-resistant inks and archival paper. For collection records, print on acid-free paper and store the file with the object's paperwork.</p>
+<h3 id="reusing-templates-across-exhibits">Reusing templates across exhibits</h3>
+<p>Keep a folder for each exhibit. Save the finished PDF, the source text, and a note about who approved it. When the next exhibit comes along, you can copy the structure and swap the content. That is how a small museum builds a repeatable process without buying new software.</p>
+<p>Next: go back to the <a href="#top">handbook index</a> or open the <a href="labels.html">printable labels</a>.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="wrap">
+      <p>The Small Museum AI Handbook, copyright (c) 2026 Asdale Dynamics, LLC.</p>
+      <p>Released under the <a href="../LICENSE">MIT License</a>. Verify all local facts before publishing.</p>
+    </div>
+  </footer>
+</body>
+</html>

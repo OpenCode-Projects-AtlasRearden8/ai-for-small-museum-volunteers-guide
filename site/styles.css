@@ -1,0 +1,821 @@
+:root {
+  --ink: #231f1a;
+  --muted: #5c5449;
+  --paper: #fffdf8;
+  --cream: #f6efe2;
+  --line: #d8cbb8;
+  --rust: #8a3f24;
+  --forest: #2f4a3a;
+  --gold: #b07a2a;
+  --focus: #1f6feb;
+  --shadow: 0 12px 30px rgba(35, 31, 26, 0.14);
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  margin: 0 0 0.6rem;
+}
+
+h2 {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  margin: 2.2rem 0 0.7rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+  margin: 1.4rem 0 0.4rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--rust);
+}
+
+a:hover {
+  color: var(--forest);
+}
+
+a:focus-visible,
+button:focus-visible,
+[contenteditable]:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0.5rem;
+  z-index: 20;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 0.6rem 1rem;
+  border-radius: 0.3rem;
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  left: 0.5rem;
+}
+
+.wrap {
+  width: min(1080px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.site-header {
+  background: var(--ink);
+  color: var(--paper);
+  border-bottom: 4px solid var(--gold);
+}
+
+.site-header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  padding: 0.9rem 0;
+}
+
+.brand {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  letter-spacing: 0.01em;
+}
+
+.brand a {
+  color: var(--paper);
+  text-decoration: none;
+}
+
+.main-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav a {
+  color: var(--paper);
+  text-decoration: none;
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible {
+  border-bottom-color: var(--gold);
+}
+
+main {
+  padding: 2.4rem 0 3.5rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: center;
+  padding: 1rem 0 2rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--rust);
+  margin-bottom: 0.5rem;
+}
+
+.lede {
+  font-size: 1.2rem;
+  color: var(--muted);
+  max-width: 62ch;
+}
+
+.hero-panel {
+  background: var(--forest);
+  color: var(--paper);
+  border-radius: 0.5rem;
+  padding: 1.4rem 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.hero-panel h2 {
+  color: var(--paper);
+  margin-top: 0;
+  font-size: 1.25rem;
+}
+
+.hero-panel ol {
+  margin: 0;
+  padding-left: 1.3rem;
+}
+
+.hero-panel li {
+  margin-bottom: 0.45rem;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 1.3rem;
+}
+
+.button {
+  display: inline-block;
+  background: var(--rust);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 0.7rem 1.15rem;
+  border: 2px solid var(--rust);
+  border-radius: 0.35rem;
+  cursor: pointer;
+  font-size: 1rem;
+  font-family: var(--sans);
+}
+
+.button:hover {
+  background: var(--forest);
+  border-color: var(--forest);
+  color: #fff;
+}
+
+.button--ghost {
+  background: transparent;
+  color: var(--rust);
+}
+
+.button--ghost:hover {
+  background: var(--rust);
+  color: #fff;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+  gap: 1rem;
+  margin: 1.2rem 0 0.5rem;
+}
+
+.card {
+  display: block;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--gold);
+  border-radius: 0.4rem;
+  padding: 1.1rem 1.2rem;
+  text-decoration: none;
+  color: var(--ink);
+  box-shadow: 0 2px 0 rgba(35, 31, 26, 0.04);
+}
+
+.card:hover {
+  border-top-color: var(--rust);
+  box-shadow: var(--shadow);
+  color: var(--ink);
+}
+
+.card h3 {
+  margin: 0 0 0.35rem;
+  color: var(--rust);
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.note {
+  background: #fff7e6;
+  border-left: 5px solid var(--gold);
+  padding: 1rem 1.2rem;
+  border-radius: 0 0.35rem 0.35rem 0;
+  margin: 2rem 0;
+}
+
+.note h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.note p:last-child,
+.note ul:last-child {
+  margin-bottom: 0;
+}
+
+.checklist {
+  list-style: none;
+  padding-left: 0;
+}
+
+.checklist li {
+  position: relative;
+  padding-left: 1.7rem;
+  margin-bottom: 0.55rem;
+}
+
+.checklist li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.25rem;
+  width: 0.95rem;
+  height: 0.95rem;
+  border: 2px solid var(--forest);
+  border-radius: 0.15rem;
+}
+
+.site-footer {
+  background: var(--ink);
+  color: #e9e1d3;
+  padding: 1.6rem 0;
+  font-size: 0.92rem;
+}
+
+.site-footer a {
+  color: #f3c98d;
+}
+
+.site-footer p {
+  margin: 0.2rem 0;
+}
+
+.intro {
+  max-width: 70ch;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 0.4rem;
+  padding: 0.9rem 1.1rem;
+  margin: 1.2rem 0;
+}
+
+.controls p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.edit-tip {
+  display: inline-block;
+  font-size: 0.85rem;
+  color: var(--muted);
+  border: 1px dashed var(--line);
+  border-radius: 999px;
+  padding: 0.2rem 0.7rem;
+  margin-bottom: 0.8rem;
+}
+
+.sheet {
+  background: #fff;
+  width: 8.5in;
+  max-width: 100%;
+  min-height: 11in;
+  margin: 1.5rem auto;
+  padding: 0.5in;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.sheet-head {
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 0.35in;
+  padding-bottom: 0.15in;
+}
+
+.sheet-head h2 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.sheet-head p {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.label {
+  background: #fff;
+  border: 1px solid #b9b0a1;
+  padding: 0.3in;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1in;
+  overflow: hidden;
+  break-inside: avoid;
+}
+
+.label h3 {
+  margin: 0;
+  line-height: 1.12;
+}
+
+.label p {
+  margin: 0;
+}
+
+.label .kicker {
+  font-size: 9pt;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #6b5e4d;
+  font-weight: 700;
+}
+
+.label .credit {
+  font-size: 8pt;
+  color: #7b6f5e;
+  margin-top: auto;
+}
+
+.label--lg {
+  width: 5in;
+  min-height: 7in;
+}
+
+.label--lg h3 {
+  font-size: 24pt;
+}
+
+.label--lg p {
+  font-size: 18pt;
+  line-height: 1.35;
+}
+
+.label--md {
+  width: 4in;
+  min-height: 6in;
+}
+
+.label--md h3 {
+  font-size: 20pt;
+}
+
+.label--md p {
+  font-size: 16pt;
+  line-height: 1.35;
+}
+
+.label--sm {
+  width: 3in;
+  min-height: 5in;
+}
+
+.label--sm h3 {
+  font-size: 17pt;
+}
+
+.label--sm p {
+  font-size: 14pt;
+  line-height: 1.35;
+}
+
+.label-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3in;
+  align-items: flex-start;
+}
+
+.tour-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 3.6in);
+  grid-auto-rows: 3in;
+  gap: 0.12in;
+}
+
+.tour-card {
+  border: 1px dashed #9a8f7f;
+  padding: 0.14in;
+  display: flex;
+  flex-direction: column;
+  gap: 0.03in;
+  overflow: hidden;
+  font-size: 10pt;
+  line-height: 1.25;
+  break-inside: avoid;
+}
+
+.tour-card h3 {
+  margin: 0;
+  font-size: 12.5pt;
+  line-height: 1.15;
+}
+
+.tour-card p {
+  margin: 0;
+}
+
+.tour-card .label-word {
+  font-size: 7pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: #6b5e4d;
+}
+
+.tour-card .foot {
+  margin-top: auto;
+  font-size: 7pt;
+  color: #7b6f5e;
+}
+
+[contenteditable="true"] {
+  border-radius: 0.12rem;
+}
+
+[contenteditable="true"]:hover {
+  background: #fffbea;
+}
+
+[contenteditable="true"]:focus {
+  background: #fffbea;
+}
+
+
+.handbook {
+  max-width: 78ch;
+}
+
+.handbook h2 {
+  margin-top: 3rem;
+  padding-top: 1.2rem;
+  border-top: 2px solid var(--line);
+}
+
+.handbook h2:first-of-type {
+  border-top: 0;
+  margin-top: 0;
+}
+
+.handbook h3 {
+  margin-top: 1.9rem;
+}
+
+.handbook h4 {
+  font-family: var(--sans);
+  font-size: 1.02rem;
+  margin: 1.4rem 0 0.4rem;
+}
+
+.handbook p,
+.handbook li {
+  max-width: 72ch;
+}
+
+.handbook table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.6rem;
+  font-size: 0.95rem;
+}
+
+.handbook th,
+.handbook td {
+  border: 1px solid var(--line);
+  padding: 0.5rem 0.6rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.handbook th {
+  background: var(--forest);
+  color: var(--paper);
+  font-family: var(--sans);
+  font-size: 0.88rem;
+}
+
+.handbook tbody tr:nth-child(even) td {
+  background: #fbf6ec;
+}
+
+.handbook blockquote {
+  margin: 1.3rem 0;
+  padding: 0.9rem 1.2rem;
+  border-left: 5px solid var(--gold);
+  background: #fff7e6;
+}
+
+.handbook blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.handbook code {
+  background: #efe6d5;
+  padding: 0.12rem 0.32rem;
+  border-radius: 0.2rem;
+  font-size: 0.9em;
+}
+
+.handbook pre {
+  background: #2b2620;
+  color: #f6efe2;
+  padding: 1rem 1.2rem;
+  border-radius: 0.4rem;
+  overflow-x: auto;
+  line-height: 1.5;
+}
+
+.handbook pre code {
+  background: none;
+  padding: 0;
+  color: inherit;
+  font-size: 0.88rem;
+}
+
+.handbook ul,
+.handbook ol {
+  padding-left: 1.5rem;
+}
+
+.handbook li {
+  margin-bottom: 0.45rem;
+}
+
+.handbook hr {
+  border: 0;
+  border-top: 2px solid var(--line);
+  margin: 2.2rem 0;
+}
+
+.handbook .box {
+  display: inline-block;
+  width: 0.9em;
+  height: 0.9em;
+  border: 2px solid var(--forest);
+  border-radius: 2px;
+  margin-right: 0.4em;
+  vertical-align: -0.08em;
+}
+
+.handbook a {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 780px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .sheet {
+    width: 100%;
+    min-height: 0;
+    padding: 0.25in;
+  }
+
+  .label,
+  .label--lg,
+  .label--md,
+  .label--sm {
+    width: 100%;
+    min-height: 0;
+  }
+
+  .label--lg p {
+    font-size: 1.2rem;
+  }
+
+  .label--md p {
+    font-size: 1.05rem;
+  }
+
+  .label--sm p {
+    font-size: 1rem;
+  }
+
+  .tour-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15in;
+  }
+
+  .tour-card {
+    width: 100%;
+    min-height: 0;
+  }
+
+  .tour-card h3 {
+    font-size: 1.05rem;
+  }
+
+  .handbook {
+    max-width: none;
+  }
+
+  .handbook table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+@media print {
+  @page {
+    size: letter;
+    margin: 0.5in;
+  }
+
+  html,
+  body {
+    background: #fff;
+  }
+
+  body {
+    font-size: 11pt;
+  }
+
+  .no-print,
+  .site-header,
+  .site-footer,
+  .skip-link {
+    display: none !important;
+  }
+
+  main {
+    padding: 0;
+  }
+
+  .wrap {
+    width: auto;
+    margin: 0;
+  }
+
+  .sheet {
+    width: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    page-break-after: always;
+  }
+
+  .sheet:last-of-type {
+    page-break-after: auto;
+  }
+
+  .sheet-head {
+    display: none;
+  }
+
+  .label {
+    border: 1px dashed #999;
+    break-inside: avoid;
+    min-height: 0;
+  }
+
+  .label--lg {
+    width: 5in;
+    height: 7in;
+  }
+
+  .label--md {
+    width: 4in;
+    height: 6in;
+  }
+
+  .label--sm {
+    width: 3in;
+    height: 5in;
+  }
+
+  [contenteditable="true"],
+  [contenteditable="true"]:focus,
+  [contenteditable="true"]:hover {
+    background: transparent;
+  }
+
+  .label--lg p {
+    font-size: 18pt;
+  }
+
+  .label--md p {
+    font-size: 16pt;
+  }
+
+  .label--sm p {
+    font-size: 14pt;
+  }
+
+  .tour-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 3.6in);
+    grid-auto-rows: 3in;
+    gap: 0.12in;
+  }
+
+  .tour-card {
+    width: auto;
+    min-height: 0;
+    border: 1px dashed #999;
+    break-inside: avoid;
+  }
+
+  .tour-card h3 {
+    font-size: 12.5pt;
+  }
+
+  .handbook {
+    max-width: none;
+  }
+
+  .handbook h2,
+  .handbook h3 {
+    break-after: avoid;
+  }
+
+  .handbook table,
+  .handbook pre,
+  .handbook blockquote {
+    break-inside: avoid;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}

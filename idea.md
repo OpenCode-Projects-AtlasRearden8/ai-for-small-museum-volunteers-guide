@@ -1,0 +1,6 @@
+Problem: A volunteer docent at a small county historical society must write twelve exhibit labels, a 30-minute school-tour script, and a grant blurb by Friday, alone and unpaid, and ends up recycling stale brochure text because every blank page costs an evening.
+Who: Volunteer docents and one-to-three-person staff at small US historical societies, local museums, and heritage houses who handle labels, tours, collection notes, grants, and newsletters themselves.
+Today: They copy old brochure wording, ask a board member for a last-minute read, or use generic chatbot prompts that produce vague, jargon-heavy, or invented facts; labels get rewritten late, school tours turn into dry lectures, and grant deadlines slip.
+Alternatives: "AI for nonprofits" webinars from groups like TechSoup are broad and not museum-specific, with no label or tour templates; AASLH and NCPH exhibit resources are excellent but assume paid staff, charge for some materials, and do not cover AI drafting or verification workflows.
+Why this wins: It is a free, local-first, museum-specific manual with printable label and tour-card templates, plain-English AI prompts, and accuracy-review drills that keep a human verifier in charge, built for a one-person historical society rather than a staffed museum.
+VERDICT: BUILD

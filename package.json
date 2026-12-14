@@ -1,0 +1,12 @@
+{
+  "name": "ai-for-small-museum-volunteers-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A plain-English AI handbook and printable toolkit for volunteer docents and small historical societies.",
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC",
+  "scripts": {
+    "test": "node --test tests/content.test.mjs"
+  }
+}
